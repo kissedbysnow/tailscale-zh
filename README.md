@@ -8,9 +8,9 @@ Tailscale 官方目前没有中文界面。本项目不修改网络组件，只�
 
 ## 下载使用（推荐）
 
-本仓库**只保存脚本、翻译源文件和文档**，不包含 Tailscale 官方二进制文件，也不包含 Windows SDK 工具 `makepri.exe`。可直接使用的安装包请到 Releases 下载：
+本仓库**只保存脚本、翻译源文件和文档**，不包含 Tailscale 官方二进制文件，也不包含 Windows SDK 工具 `makepri.exe`。可直接下载安装包：[tailscale-zh-v1.106.5.zip](https://github.com/kissedbysnow/tailscale-zh/releases/download/v1.106.5/tailscale-zh-v1.106.5.zip)
 
-`tailscale-zh-v1.106.5.zip`
+SHA256：`4B8F01AD5A8840C9D0FB20C93901A3E59CBC2A052A3B2183F0F299395848E273`（861,198 字节）
 
 1. 确认已安装 **Tailscale 1.106.5**（MSI 版）。本项目验证环境安装在 `C:\Soft\Tailscale`；MSI 默认目录通常为 `C:\Program Files\Tailscale`，路径不同时用 `-Target` 指定。
 2. 解压 zip，右键 `apply.ps1` →「以管理员身份运行」，或在管理员 PowerShell 中执行：
