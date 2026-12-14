@@ -1,0 +1,160 @@
+﻿Command.auth-interactive.Text	Sign in	登录
+Command.reauth-interactive.Text	Sign in	登录
+ConnectivityPrompt_Reconnect.Text	Reconnect	重连
+ConnectivityStatus.InUseOtherUser	Tailscale is already in use by another user	Tailscale 已被其他用户占用
+ConnectivityStatus.NeedsAdminSigning	Needs admin signing	需管理员签名
+ConnectivityStatus.NeedsLogin	Needs authentication	需要登录认证
+ConnectivityStatus.NeedsMachineAuth	Needs admin approval	需管理员批准
+ConnectivityStatus.NoState	Switching...	切换中...
+ConnectivityStatus.Running	Connected	已连接
+ConnectivityStatus.ServiceProblem	Service problem	服务异常
+ConnectivityStatus.Starting	Connecting...	连接中...
+ConnectivityStatus.Stopped	Not connected	未连接
+ConnectivityToggle.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name	Tailnet connectivity	网络连接状态
+ConnectivityToggle_TailnetName.AutomationProperties.Name_Format	Current Tailnet: {0}	当前网络：{0}
+Countdown.Days	{days, plural,\n  one {# day}\n  other {# days}\n}	{days, plural,\n  one {# 天}\n  other {# 天}\n}
+Countdown.Expired	Expired	过期
+Countdown.Hours	{hours, plural,\n  one {# hour}\n  other {# hours}\n}	{hours, plural,\n  one {# 小时}\n  other {# 小时}\n}
+Countdown.Minutes	{minutes, plural,\n  one {# minute}\n  other {# minutes}\n}	{minutes, plural,\n  one {# 分钟}\n  other {# 分钟}\n}
+Countdown.Months	{months, plural,\n  one {# month}\n  other {# months}\n}	{months, plural,\n  one {# 个月}\n  other {# 个月}\n}
+Countdown.MoreThanYear	more than a year	一年以上
+Countdown.Seconds	{seconds, plural,\n  one {# second}\n  other {# seconds}\n}	{seconds, plural,\n  one {# 秒}\n  other {# 秒}\n}
+Debug.Reset.FlushDNS.ConfirmButton	Flush	刷新
+Debug.Reset.FlushDNS.ConfirmMessage	This option will flush your system's DNS cache to attempt to resolve common domain name resolution issues.	此选项将刷新系统 DNS 缓存，以解决常见的域名解析问题。
+Debug.Reset.FlushDNS.ConfirmTitle	Flush DNS cache	刷新DNS缓存
+Debug.Reset.FlushDNS.Failure	Failed to flush DNS cache: {0}	刷新 DNS 缓存失败：{0}
+Debug.Reset.FlushDNS.Success	DNS cache flushed successfully.	DNS 缓存刷新成功。
+Debug.Reset.RemoveAccounts.ConfirmButton	Remove	移除
+Debug.Reset.RemoveAccounts.ConfirmMessage	This action will log out and remove all Tailscale accounts and tailnets from this device.	此操作将注销并从此设备移除所有 Tailscale 账户和网络。
+Debug.Reset.RemoveAccounts.ConfirmTitle	Remove all accounts	移除所有账户
+Debug.Reset.RemoveAccounts.Failure	Failed to remove accounts: {0}	移除账户失败：{0}
+Debug.Reset.RemoveAccounts.Success	All accounts have been removed successfully.	所有账户已成功移除。
+Debug.Reset.ResetSettings.ConfirmButton	Reset	重置
+Debug.Reset.ResetSettings.ConfirmMessage	This action will reset all Tailscale settings and customizations.	此操作将重置所有 Tailscale 设置和自定义项。
+Debug.Reset.ResetSettings.ConfirmTitle	Reset all settings	重置所有设置
+Debug.Reset.ResetSettings.Failure	Failed to reset settings: {0}	重置设置失败：{0}
+Debug.Reset.ResetSettings.Success	All settings have been reset to their default values.	所有设置已恢复为默认值。
+Debug.Reset.Header	Reset	重置
+Debug_Reset_DropDown.Content	Reset options	重置选项
+Debug_Reset_FlushDNS.Text	Flush DNS cache	刷新DNS缓存
+Debug_Reset_RemoveAccounts.Text	Remove all accounts	移除所有账户
+Debug_Reset_ResetSettings.Text	Reset all settings	重置所有设置
+Dialogs.BugReport.DoneButton	Done	完成
+Dialogs.BugReport.Title	Bug report	反馈
+Dialogs.DisconnectReason.DisconnectButton	Disconnect	断开
+Dialogs.DisconnectReason.Title	Disconnect from Tailscale?	断开 Tailscale 连接？
+Dialogs.Cancel	Cancel	取消
+Dialogs.Ok	OK	确定
+Dialogs_BugReport_Message.Text	To report a bug, [contact our support team](https://tailscale.com/contact/support#support-form) and include the ID above. This ID helps us find the event in our own diagnostic logs.	报告问题时，请[联系支持团队](https://tailscale.com/contact/support#support-form)并提供上方 ID，便于我们在诊断日志中定位该事件。
+Dialogs_DisconnectReason_Message.Text	Your organization requires you to enter a reason for disconnecting. This answer will be logged.	贵组织要求您填写断开连接的原因。此回答将被记录。
+Dialogs_DisconnectReason_Reason.PlaceholderText	Provide a reason	请填写原因
+ExitNode.CountryCityFormat	{0}: {1}	{0}：{1}
+FrontendState.NeedsAdminSigning	Needs admin signing	需管理员签名
+FrontendState.NeedsLogin	Needs authentication	需要登录认证
+FrontendState.NeedsMachineAuth	Needs admin approval	需管理员批准
+FrontendState.NoState	Switching...	切换中...
+FrontendState.Running	Connected	已连接
+FrontendState.ServiceProblem	Service problem	服务异常
+FrontendState.Starting	Connecting...	连接中...
+FrontendState.Stopped	Not connected	未连接
+HealthIssue.tsgui.key-expiry.Text	Your authentication is about to expire. Please sign in again to stay connected to your Tailscale network.	您的身份验证即将过期，请重新登录以保持与 Tailscale 网络的连接。
+HealthIssue.tsgui.key-expiry.Title	Key expires soon	密钥将过期
+HealthIssue.tsgui.needs-auth.Text	Please sign in to establish the connection to your Tailscale network.	请登录以建立与 Tailscale 网络的连接。
+HealthIssue.tsgui.needs-auth.Title	Needs authentication	需要登录认证
+HealthIssue.tsgui.needs-reauth.Text	Your authentication has expired. Please sign in again to reestablish the connection to your Tailscale network.	您的身份验证已过期，请重新登录以恢复与 Tailscale 网络的连接。
+HealthIssue.tsgui.needs-reauth.Title	Needs reauthentication	需要重新认证
+HealthIssue.tsgui.service-problem.Text	The Tailscale service is not running.	Tailscale 服务未运行。
+HealthIssue.tsgui.service-problem.Title	Service problem	服务异常
+MainWindow.ExitNode.Label	Exit node	出口
+MainWindow.ExitNode.None	No exit node	无出口
+MainWindow.ExitNode.Pause	Stop using exit node	停止使用出口
+MainWindow.ExitNode.Play	Resume exit node	恢复出口
+ManagedBy_Support.Content	Contact support	联系支持
+Pages.Debug.Title	Troubleshoot	故障排查
+Pages.Devices.Title	Devices	设备
+Pages.ExitNodes.GroupNames.LocationBased	Location-based exit nodes	按位置的出口节点
+Pages.ExitNodes.GroupNames.TopLevel	Available exit nodes	可用出口节点
+Pages.ExitNodes.Title	Exit nodes	出口
+Pages.Profiles.Title	Current profile	当前配置
+Pages.Settings.Title	Settings	设置
+Pages_Debug_ActionsHeader.Text	Actions	操作
+Pages_Debug_CurrentIssuesHeader.Text	Current issues	当前问题
+Pages_Debug_NoHealthWarnings.Text	No known issues on our end	暂无已知问题
+Pages_Devices_DetailName_Expiry.Text	Key expiry	有效期
+Pages_Devices_DetailName_OS.Text	OS	操作系统
+Pages_Devices_DetailValue_NeverExpires.Text	Never	永不
+Pages_Devices_DeviceDetailsPane_DefaultTemplate.Text	Select a device to see its details	选择一个设备以查看详情
+Pages_Devices_DeviceDetailsPane_Details.Text	Details	详情
+Pages_Devices_DeviceDetailsPane_TailscaleAddresses.Text	Tailscale addresses	Tailscale 地址
+Pages_Devices_OnlineStatusTextConverter.FalseValue	Not connected	未连接
+Pages_Devices_OnlineStatusTextConverter.TrueValue	Connected	已连接
+Pages_ExitNodes_Country.Subtitle	{cities, plural,\n  one {# city}\n  other {# cities}\n}	{cities, plural,\n  one {# 个城市}\n  other {# 个城市}\n}
+Pages_ExitNodes_ExitNodeDetailsPane_DefaultTemplate.Text	Select an exit node or location to see its details	选择出口节点或位置以查看详情
+Pages_ExitNodes_GroupNames_Recommended.Text	Recommended	推荐
+Pages_ExitNodes_NoExitNodesAvailable.Text	No available exit nodes	无可用出口节点
+Pages_ExitNodes_NoExitNodesAvailable_DocsLink.Content	Learn how to configure an exit node	了解如何配置出口节点
+Pages_ExitNodes_OnlineStatusTextConverter.FalseValue	Offline	离线
+Pages_ExitNodes_OnlineStatusTextConverter.TrueValue	Online	在线
+Pages_ExitNodes_SearchBox.PlaceholderText	Search	搜索
+Pages_ExitNodes_ViewFullDeviceDetails.Content	Jump to device	跳到设备
+Preferences.AllowIncomingConnections.Label	Allow incoming connections	允许传入连接
+Preferences.AutoUpdates.Apply.Label	Automatically install updates	自动安装更新
+Preferences.ExitNodeAllowsLAN.HelpText	Allow direct access to the local network when routing traffic via an exit node.	通过出口节点路由流量时允许直接访问本地网络。
+Preferences.ExitNodeAllowsLAN.Label	Allow local network access	允许访问本地网络
+Preferences.RunAsExitNode.HelpText	Allow this device to act as a gateway for your network. Other devices can opt-in to routing their traffic through it. Once turned on, exit nodes must be approved by an admin in the admin console.	允许此设备充当您网络的网关。其他设备可选择通过它路由流量。启用后，出口节点必须由管理员在管理控制台批准。
+Preferences.RunAsExitNode.Label	Run as exit node	用作出口节点
+Preferences.RunUnattended.HelpText	Keep Tailscale running when not logged in as a user. Useful for servers and other multi-user setups.	未以用户身份登录时保持 Tailscale 运行。适用于服务器和多用户环境。
+Preferences.RunUnattended.Label	Run unattended	无人值守
+Preferences.UseTailnetRouters.HelpText	Route traffic according to your network's rules. Some networks require this to access IP addresses that don't start with 100.x.y.z	根据网络规则路由流量。某些网络需要此项才能访问不以 100.x.y.z 开头的 IP 地址。
+Preferences.UseTailnetRouters.Label	Use subnet routers	使用子网路由
+Preferences.UseTailscaleDNS.HelpText	DNS queries respect tailnet-wide DNS settings.	DNS 查询遵循网络范围的 DNS 设置。
+ProfileComboBox.PlaceholderText	Select a profile...	选择配置...
+Settings.Accounts.KeyExpiry.Header_Format	Key expiry: {0}	过期：{0}
+Settings.Accounts.KeyExpiry.Never	Key expiry: never	密钥永不过期
+Settings.Accounts.LogOut.ConfirmButton	Log out	注销
+Settings.Accounts.LogOut.ConfirmMessage	This will disconnect Tailscale and remove {0} ({1}) from this device. You will need to sign in again to reconnect.	这将断开 Tailscale 并从此设备移除 {0} ({1})。您需要重新登录才能重新连接。
+Settings.Accounts.LogOut.ConfirmTitle	Log out of this account	注销此账户
+Settings.Accounts.Remove.ConfirmButton	Remove	移除
+Settings.Accounts.Remove.ConfirmMessage	This will remove {0} ({1}) from this device. You will need to sign in again to use this account.	这将从此设备移除 {0} ({1})。您需要重新登录才能使用此账户。
+Settings.Accounts.Remove.ConfirmTitle	Remove account	移除账户
+Settings.AppPreferences.NewVersionAvailable.Description	Tailscale for Windows {0} is ready to be installed	Tailscale for Windows {0} 已可安装
+Settings.AppPreferences.NewVersionAvailable.Header	New version available	有新版本可用
+Settings.AppPreferences.NewVersionAvailable.Install	Install now	安装
+Settings.BugReport.ButtonText	Collect diagnostics	收集诊断信息
+Settings.BugReport.Description	Collect diagnostics to send along requests to our support team.	收集诊断信息以随请求发送给我们的支持团队。
+Settings.BugReport.Header	Bug report	反馈
+Settings.ManagedBy.Explainer	{0} is managing Tailscale on this PC.\nSome features might have been customized or hidden by your system administrator.	{0} 正在此电脑上管理 Tailscale。\n部分功能可能已被系统管理员自定义或隐藏。
+Settings.Version.Header	Tailscale for Windows	Tailscale Windows 版
+Settings_Accounts.Header	Accounts	账户
+Settings_Accounts_Account_LogOut.Header	Log out of this account	注销此账户
+Settings_Accounts_Account_LogOutButton.Content	Log out	注销
+Settings_Accounts_Account_Remove.Header	Remove account	移除账户
+Settings_Accounts_Account_RemoveButton.Content	Remove	移除
+Settings_Accounts_Account_RenewButton.Content	Renew	续期
+Settings_Accounts_Account_SwitchButton.Content	Switch	切换
+Settings_Accounts_AddAccountButton.Content	Add account	加账户
+Settings_AppPreferences.Header	App preferences	应用设置
+Settings_DNS_GlobalDNS.Header	Resolvers	解析器
+Settings_DNS_GlobalDNS_None.Title	Global nameservers aren't configured for this tailnet.	此网络未配置全局名称服务器。
+Settings_DNS_GlobalDNS_None_LearnMore.Content	Learn more	详情
+Settings_DNS_SearchDomains.Header	Search domains	搜索域
+Settings_DNS_SplitDNS_Route.HeaderFormat	Route: {0}	路由 {0}
+Settings_ExitNodes.Header	Exit nodes	出口
+Settings_Version_Acknowledgements.Content	Acknowledgements	致谢
+Settings_Version_CopyrightText.Text	© Tailscale Inc. All rights reserved. Tailscale is a registered trademark of Tailscale Inc.	© Tailscale Inc. 保留所有权利。Tailscale 是 Tailscale Inc. 的注册商标。
+Settings_Version_LegalNotice.Text	WireGuard is a registered trademark of Jason A. Donenfeld.	WireGuard 是 Jason A. Donenfeld 的注册商标。
+Settings_Version_PrivacyPolicy.Content	Privacy Policy	隐私政策
+Settings_Version_TermsOfService.Content	Terms of Service	服务条款
+SwitchProfileButton.Content	Switch Profile	切换配置
+TitleBar_ProfileSwitcherButton.AutomationProperties.Name_Format	Account: {0}	账户：{0}
+TitleBar_ProfileSwitcherButton.ToolTip_Format	Account: {0}	账户：{0}
+TitleBar_ProfileSwitcherMenu_AccountSettings.Text	Account settings	账户设置
+TitleBar_ProfileSwitcherMenu_AddAccount.Text	Add account	加账户
+UnknownProfile.Text	(unknown profile)	(未知配置)
+UnknownStatus.Text	(unknown status)	(未知状态)
+Version.DisplayFormat	Version {0}	版本 {0}
+Version.DisplayFormat_Unstable	Version {0} (unstable)	版本 {0} (测试版)
+Pages_Devices_AddressType_MagicDNS	MagicDNS hostname	MagicDNS 主机名
+Pages_Devices_Group_Tagged	Tagged devices	标记设备
+Pages_Devices_Group_This	This device	本设备
+Pages_Devices_Group_Your	Your devices	我的设备

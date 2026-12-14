@@ -1,0 +1,682 @@
+[
+ {
+  "name": "Command.auth-interactive.Text",
+  "value": "Sign in"
+ },
+ {
+  "name": "Command.reauth-interactive.Text",
+  "value": "Sign in"
+ },
+ {
+  "name": "ConnectivityPrompt_Reconnect.Text",
+  "value": "Reconnect"
+ },
+ {
+  "name": "ConnectivityStatus.InUseOtherUser",
+  "value": "Tailscale is already in use by another user"
+ },
+ {
+  "name": "ConnectivityStatus.NeedsAdminSigning",
+  "value": "Needs admin signing"
+ },
+ {
+  "name": "ConnectivityStatus.NeedsLogin",
+  "value": "Needs authentication"
+ },
+ {
+  "name": "ConnectivityStatus.NeedsMachineAuth",
+  "value": "Needs admin approval"
+ },
+ {
+  "name": "ConnectivityStatus.NoState",
+  "value": "Switching..."
+ },
+ {
+  "name": "ConnectivityStatus.Running",
+  "value": "Connected"
+ },
+ {
+  "name": "ConnectivityStatus.ServiceProblem",
+  "value": "Service problem"
+ },
+ {
+  "name": "ConnectivityStatus.Starting",
+  "value": "Connecting..."
+ },
+ {
+  "name": "ConnectivityStatus.Stopped",
+  "value": "Not connected"
+ },
+ {
+  "name": "ConnectivityToggle.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name",
+  "value": "Tailnet connectivity"
+ },
+ {
+  "name": "ConnectivityToggle_TailnetName.AutomationProperties.Name_Format",
+  "value": "Current Tailnet: {0}"
+ },
+ {
+  "name": "Countdown.Days",
+  "value": "{days, plural,\r\n  one {# day}\r\n  other {# days}\r\n}"
+ },
+ {
+  "name": "Countdown.Expired",
+  "value": "Expired"
+ },
+ {
+  "name": "Countdown.Hours",
+  "value": "{hours, plural,\r\n  one {# hour}\r\n  other {# hours}\r\n}"
+ },
+ {
+  "name": "Countdown.Minutes",
+  "value": "{minutes, plural,\r\n  one {# minute}\r\n  other {# minutes}\r\n}"
+ },
+ {
+  "name": "Countdown.Months",
+  "value": "{months, plural,\r\n  one {# month}\r\n  other {# months}\r\n}"
+ },
+ {
+  "name": "Countdown.MoreThanYear",
+  "value": "more than a year"
+ },
+ {
+  "name": "Countdown.Seconds",
+  "value": "{seconds, plural,\r\n  one {# second}\r\n  other {# seconds}\r\n}"
+ },
+ {
+  "name": "Debug.Reset.FlushDNS.ConfirmButton",
+  "value": "Flush"
+ },
+ {
+  "name": "Debug.Reset.FlushDNS.ConfirmMessage",
+  "value": "This option will flush your system's DNS cache to attempt to resolve common domain name resolution issues."
+ },
+ {
+  "name": "Debug.Reset.FlushDNS.ConfirmTitle",
+  "value": "Flush DNS cache"
+ },
+ {
+  "name": "Debug.Reset.FlushDNS.Failure",
+  "value": "Failed to flush DNS cache: {0}"
+ },
+ {
+  "name": "Debug.Reset.FlushDNS.Success",
+  "value": "DNS cache flushed successfully."
+ },
+ {
+  "name": "Debug.Reset.RemoveAccounts.ConfirmButton",
+  "value": "Remove"
+ },
+ {
+  "name": "Debug.Reset.RemoveAccounts.ConfirmMessage",
+  "value": "This action will log out and remove all Tailscale accounts and tailnets from this device."
+ },
+ {
+  "name": "Debug.Reset.RemoveAccounts.ConfirmTitle",
+  "value": "Remove all accounts"
+ },
+ {
+  "name": "Debug.Reset.RemoveAccounts.Failure",
+  "value": "Failed to remove accounts: {0}"
+ },
+ {
+  "name": "Debug.Reset.RemoveAccounts.Success",
+  "value": "All accounts have been removed successfully."
+ },
+ {
+  "name": "Debug.Reset.ResetSettings.ConfirmButton",
+  "value": "Reset"
+ },
+ {
+  "name": "Debug.Reset.ResetSettings.ConfirmMessage",
+  "value": "This action will reset all Tailscale settings and customizations."
+ },
+ {
+  "name": "Debug.Reset.ResetSettings.ConfirmTitle",
+  "value": "Reset all settings"
+ },
+ {
+  "name": "Debug.Reset.ResetSettings.Failure",
+  "value": "Failed to reset settings: {0}"
+ },
+ {
+  "name": "Debug.Reset.ResetSettings.Success",
+  "value": "All settings have been reset to their default values."
+ },
+ {
+  "name": "Debug.Reset.Header",
+  "value": "Reset"
+ },
+ {
+  "name": "Debug_Reset_DropDown.Content",
+  "value": "Reset options"
+ },
+ {
+  "name": "Debug_Reset_FlushDNS.Text",
+  "value": "Flush DNS cache"
+ },
+ {
+  "name": "Debug_Reset_RemoveAccounts.Text",
+  "value": "Remove all accounts"
+ },
+ {
+  "name": "Debug_Reset_ResetSettings.Text",
+  "value": "Reset all settings"
+ },
+ {
+  "name": "Dialogs.BugReport.DoneButton",
+  "value": "Done"
+ },
+ {
+  "name": "Dialogs.BugReport.Title",
+  "value": "Bug report"
+ },
+ {
+  "name": "Dialogs.DisconnectReason.DisconnectButton",
+  "value": "Disconnect"
+ },
+ {
+  "name": "Dialogs.DisconnectReason.Title",
+  "value": "Disconnect from Tailscale?"
+ },
+ {
+  "name": "Dialogs.Cancel",
+  "value": "Cancel"
+ },
+ {
+  "name": "Dialogs.Ok",
+  "value": "OK"
+ },
+ {
+  "name": "Dialogs_BugReport_Message.Text",
+  "value": "To report a bug, [contact our support team](https://tailscale.com/contact/support#support-form) and include the ID above. This ID helps us find the event in our own diagnostic logs."
+ },
+ {
+  "name": "Dialogs_DisconnectReason_Message.Text",
+  "value": "Your organization requires you to enter a reason for disconnecting. This answer will be logged."
+ },
+ {
+  "name": "Dialogs_DisconnectReason_Reason.PlaceholderText",
+  "value": "Provide a reason"
+ },
+ {
+  "name": "ExitNode.CountryCityFormat",
+  "value": "{0}: {1}"
+ },
+ {
+  "name": "FrontendState.NeedsAdminSigning",
+  "value": "Needs admin signing"
+ },
+ {
+  "name": "FrontendState.NeedsLogin",
+  "value": "Needs authentication"
+ },
+ {
+  "name": "FrontendState.NeedsMachineAuth",
+  "value": "Needs admin approval"
+ },
+ {
+  "name": "FrontendState.NoState",
+  "value": "Switching..."
+ },
+ {
+  "name": "FrontendState.Running",
+  "value": "Connected"
+ },
+ {
+  "name": "FrontendState.ServiceProblem",
+  "value": "Service problem"
+ },
+ {
+  "name": "FrontendState.Starting",
+  "value": "Connecting..."
+ },
+ {
+  "name": "FrontendState.Stopped",
+  "value": "Not connected"
+ },
+ {
+  "name": "HealthIssue.tsgui.key-expiry.Text",
+  "value": "Your authentication is about to expire. Please sign in again to stay connected to your Tailscale network."
+ },
+ {
+  "name": "HealthIssue.tsgui.key-expiry.Title",
+  "value": "Key expires soon"
+ },
+ {
+  "name": "HealthIssue.tsgui.needs-auth.Text",
+  "value": "Please sign in to establish the connection to your Tailscale network."
+ },
+ {
+  "name": "HealthIssue.tsgui.needs-auth.Title",
+  "value": "Needs authentication"
+ },
+ {
+  "name": "HealthIssue.tsgui.needs-reauth.Text",
+  "value": "Your authentication has expired. Please sign in again to reestablish the connection to your Tailscale network."
+ },
+ {
+  "name": "HealthIssue.tsgui.needs-reauth.Title",
+  "value": "Needs reauthentication"
+ },
+ {
+  "name": "HealthIssue.tsgui.service-problem.Text",
+  "value": "The Tailscale service is not running."
+ },
+ {
+  "name": "HealthIssue.tsgui.service-problem.Title",
+  "value": "Service problem"
+ },
+ {
+  "name": "MainWindow.ExitNode.Label",
+  "value": "Exit node"
+ },
+ {
+  "name": "MainWindow.ExitNode.None",
+  "value": "No exit node"
+ },
+ {
+  "name": "MainWindow.ExitNode.Pause",
+  "value": "Stop using exit node"
+ },
+ {
+  "name": "MainWindow.ExitNode.Play",
+  "value": "Resume exit node"
+ },
+ {
+  "name": "ManagedBy_Support.Content",
+  "value": "Contact support"
+ },
+ {
+  "name": "Pages.Debug.Title",
+  "value": "Troubleshoot"
+ },
+ {
+  "name": "Pages.Devices.Title",
+  "value": "Devices"
+ },
+ {
+  "name": "Pages.ExitNodes.GroupNames.LocationBased",
+  "value": "Location-based exit nodes"
+ },
+ {
+  "name": "Pages.ExitNodes.GroupNames.TopLevel",
+  "value": "Available exit nodes"
+ },
+ {
+  "name": "Pages.ExitNodes.Title",
+  "value": "Exit nodes"
+ },
+ {
+  "name": "Pages.Profiles.Title",
+  "value": "Current profile"
+ },
+ {
+  "name": "Pages.Settings.Title",
+  "value": "Settings"
+ },
+ {
+  "name": "Pages.Settings_DNS.Title",
+  "value": "Tailscale DNS"
+ },
+ {
+  "name": "Pages_Debug_ActionsHeader.Text",
+  "value": "Actions"
+ },
+ {
+  "name": "Pages_Debug_CurrentIssuesHeader.Text",
+  "value": "Current issues"
+ },
+ {
+  "name": "Pages_Debug_NoHealthWarnings.Text",
+  "value": "No known issues on our end"
+ },
+ {
+  "name": "Pages_Devices_DetailName_Expiry.Text",
+  "value": "Key expiry"
+ },
+ {
+  "name": "Pages_Devices_DetailName_OS.Text",
+  "value": "OS"
+ },
+ {
+  "name": "Pages_Devices_DetailValue_NeverExpires.Text",
+  "value": "Never"
+ },
+ {
+  "name": "Pages_Devices_DeviceDetailsPane_DefaultTemplate.Text",
+  "value": "Select a device to see its details"
+ },
+ {
+  "name": "Pages_Devices_DeviceDetailsPane_Details.Text",
+  "value": "Details"
+ },
+ {
+  "name": "Pages_Devices_DeviceDetailsPane_TailscaleAddresses.Text",
+  "value": "Tailscale addresses"
+ },
+ {
+  "name": "Pages_Devices_OnlineStatusTextConverter.FalseValue",
+  "value": "Not connected"
+ },
+ {
+  "name": "Pages_Devices_OnlineStatusTextConverter.TrueValue",
+  "value": "Connected"
+ },
+ {
+  "name": "Pages_ExitNodes_Country.Subtitle",
+  "value": "{cities, plural,\r\n  one {# city}\r\n  other {# cities}\r\n}"
+ },
+ {
+  "name": "Pages_ExitNodes_ExitNodeDetailsPane_DefaultTemplate.Text",
+  "value": "Select an exit node or location to see its details"
+ },
+ {
+  "name": "Pages_ExitNodes_GroupNames_Recommended.Text",
+  "value": "Recommended"
+ },
+ {
+  "name": "Pages_ExitNodes_NoExitNodesAvailable.Text",
+  "value": "No available exit nodes"
+ },
+ {
+  "name": "Pages_ExitNodes_NoExitNodesAvailable_DocsLink.Content",
+  "value": "Learn how to configure an exit node"
+ },
+ {
+  "name": "Pages_ExitNodes_NoExitNodesAvailable_DocsLink.NavigateUri",
+  "value": "https://tailscale.com/docs/features/exit-nodes#configure-an-exit-node"
+ },
+ {
+  "name": "Pages_ExitNodes_OnlineStatusTextConverter.FalseValue",
+  "value": "Offline"
+ },
+ {
+  "name": "Pages_ExitNodes_OnlineStatusTextConverter.TrueValue",
+  "value": "Online"
+ },
+ {
+  "name": "Pages_ExitNodes_SearchBox.PlaceholderText",
+  "value": "Search"
+ },
+ {
+  "name": "Pages_ExitNodes_ViewFullDeviceDetails.Content",
+  "value": "Jump to device"
+ },
+ {
+  "name": "Preferences.AllowIncomingConnections.Label",
+  "value": "Allow incoming connections"
+ },
+ {
+  "name": "Preferences.AutoUpdates.Apply.Label",
+  "value": "Automatically install updates"
+ },
+ {
+  "name": "Preferences.ExitNodeAllowsLAN.HelpText",
+  "value": "Allow direct access to the local network when routing traffic via an exit node."
+ },
+ {
+  "name": "Preferences.ExitNodeAllowsLAN.Label",
+  "value": "Allow local network access"
+ },
+ {
+  "name": "Preferences.RunAsExitNode.HelpText",
+  "value": "Allow this device to act as a gateway for your network. Other devices can opt-in to routing their traffic through it. Once turned on, exit nodes must be approved by an admin in the admin console."
+ },
+ {
+  "name": "Preferences.RunAsExitNode.Label",
+  "value": "Run as exit node"
+ },
+ {
+  "name": "Preferences.RunUnattended.HelpText",
+  "value": "Keep Tailscale running when not logged in as a user. Useful for servers and other multi-user setups."
+ },
+ {
+  "name": "Preferences.RunUnattended.Label",
+  "value": "Run unattended"
+ },
+ {
+  "name": "Preferences.UseTailnetRouters.HelpText",
+  "value": "Route traffic according to your network's rules. Some networks require this to access IP addresses that don't start with 100.x.y.z"
+ },
+ {
+  "name": "Preferences.UseTailnetRouters.Label",
+  "value": "Use subnet routers"
+ },
+ {
+  "name": "Preferences.UseTailscaleDNS.HelpText",
+  "value": "DNS queries respect tailnet-wide DNS settings."
+ },
+ {
+  "name": "Preferences.UseTailscaleDNS.Label",
+  "value": "Tailscale DNS"
+ },
+ {
+  "name": "ProfileComboBox.PlaceholderText",
+  "value": "Select a profile..."
+ },
+ {
+  "name": "Settings.Accounts.KeyExpiry.Header_Format",
+  "value": "Key expiry: {0}"
+ },
+ {
+  "name": "Settings.Accounts.KeyExpiry.Never",
+  "value": "Key expiry: never"
+ },
+ {
+  "name": "Settings.Accounts.LogOut.ConfirmButton",
+  "value": "Log out"
+ },
+ {
+  "name": "Settings.Accounts.LogOut.ConfirmMessage",
+  "value": "This will disconnect Tailscale and remove {0} ({1}) from this device. You will need to sign in again to reconnect."
+ },
+ {
+  "name": "Settings.Accounts.LogOut.ConfirmTitle",
+  "value": "Log out of this account"
+ },
+ {
+  "name": "Settings.Accounts.Remove.ConfirmButton",
+  "value": "Remove"
+ },
+ {
+  "name": "Settings.Accounts.Remove.ConfirmMessage",
+  "value": "This will remove {0} ({1}) from this device. You will need to sign in again to use this account."
+ },
+ {
+  "name": "Settings.Accounts.Remove.ConfirmTitle",
+  "value": "Remove account"
+ },
+ {
+  "name": "Settings.AppPreferences.NewVersionAvailable.Description",
+  "value": "Tailscale for Windows {0} is ready to be installed"
+ },
+ {
+  "name": "Settings.AppPreferences.NewVersionAvailable.Header",
+  "value": "New version available"
+ },
+ {
+  "name": "Settings.AppPreferences.NewVersionAvailable.Install",
+  "value": "Install now"
+ },
+ {
+  "name": "Settings.BugReport.ButtonText",
+  "value": "Collect diagnostics"
+ },
+ {
+  "name": "Settings.BugReport.Description",
+  "value": "Collect diagnostics to send along requests to our support team."
+ },
+ {
+  "name": "Settings.BugReport.Header",
+  "value": "Bug report"
+ },
+ {
+  "name": "Settings.ManagedBy.Explainer",
+  "value": "{0} is managing Tailscale on this PC.\r\nSome features might have been customized or hidden by your system administrator."
+ },
+ {
+  "name": "Settings.Version.Header",
+  "value": "Tailscale for Windows"
+ },
+ {
+  "name": "Settings_Accounts.Header",
+  "value": "Accounts"
+ },
+ {
+  "name": "Settings_Accounts_Account_LogOut.Header",
+  "value": "Log out of this account"
+ },
+ {
+  "name": "Settings_Accounts_Account_LogOutButton.Content",
+  "value": "Log out"
+ },
+ {
+  "name": "Settings_Accounts_Account_Remove.Header",
+  "value": "Remove account"
+ },
+ {
+  "name": "Settings_Accounts_Account_RemoveButton.Content",
+  "value": "Remove"
+ },
+ {
+  "name": "Settings_Accounts_Account_RenewButton.Content",
+  "value": "Renew"
+ },
+ {
+  "name": "Settings_Accounts_Account_SwitchButton.Content",
+  "value": "Switch"
+ },
+ {
+  "name": "Settings_Accounts_AddAccountButton.Content",
+  "value": "Add account"
+ },
+ {
+  "name": "Settings_AppPreferences.Header",
+  "value": "App preferences"
+ },
+ {
+  "name": "Settings_DNS_GlobalDNS.Header",
+  "value": "Resolvers"
+ },
+ {
+  "name": "Settings_DNS_GlobalDNS_None.Title",
+  "value": "Global nameservers aren't configured for this tailnet."
+ },
+ {
+  "name": "Settings_DNS_GlobalDNS_None_LearnMore.Content",
+  "value": "Learn more"
+ },
+ {
+  "name": "Settings_DNS_GlobalDNS_None_LearnMore.NavigateUri",
+  "value": "https://tailscale.com/docs/reference/dns-in-tailscale#global-nameservers"
+ },
+ {
+  "name": "Settings_DNS_SearchDomains.Header",
+  "value": "Search domains"
+ },
+ {
+  "name": "Settings_DNS_SplitDNS_Route.HeaderFormat",
+  "value": "Route: {0}"
+ },
+ {
+  "name": "Settings_ExitNodes.Header",
+  "value": "Exit nodes"
+ },
+ {
+  "name": "Settings_Version_Acknowledgements.Content",
+  "value": "Acknowledgements"
+ },
+ {
+  "name": "Settings_Version_Acknowledgements.NavigateUri",
+  "value": "https://github.com/tailscale/tailscale/blob/main/licenses/windows.md"
+ },
+ {
+  "name": "Settings_Version_CopyrightText.Text",
+  "value": "© Tailscale Inc. All rights reserved. Tailscale is a registered trademark of Tailscale Inc."
+ },
+ {
+  "name": "Settings_Version_LegalNotice.Text",
+  "value": "WireGuard is a registered trademark of Jason A. Donenfeld."
+ },
+ {
+  "name": "Settings_Version_PrivacyPolicy.Content",
+  "value": "Privacy Policy"
+ },
+ {
+  "name": "Settings_Version_PrivacyPolicy.NavigateUri",
+  "value": "https://tailscale.com/privacy-policy"
+ },
+ {
+  "name": "Settings_Version_TermsOfService.Content",
+  "value": "Terms of Service"
+ },
+ {
+  "name": "Settings_Version_TermsOfService.NavigateUri",
+  "value": "https://tailscale.com/terms"
+ },
+ {
+  "name": "SwitchProfileButton.Content",
+  "value": "Switch Profile"
+ },
+ {
+  "name": "TitleBar_ProfileSwitcherButton.AutomationProperties.Name_Format",
+  "value": "Account: {0}"
+ },
+ {
+  "name": "TitleBar_ProfileSwitcherButton.ToolTip_Format",
+  "value": "Account: {0}"
+ },
+ {
+  "name": "TitleBar_ProfileSwitcherMenu_AccountSettings.Text",
+  "value": "Account settings"
+ },
+ {
+  "name": "TitleBar_ProfileSwitcherMenu_AddAccount.Text",
+  "value": "Add account"
+ },
+ {
+  "name": "UnknownProfile.Text",
+  "value": "(unknown profile)"
+ },
+ {
+  "name": "UnknownStatus.Text",
+  "value": "(unknown status)"
+ },
+ {
+  "name": "Version.DisplayFormat",
+  "value": "Version {0}"
+ },
+ {
+  "name": "Version.DisplayFormat_Unstable",
+  "value": "Version {0} (unstable)"
+ },
+ {
+  "name": "ConnectivityDetailsFormat",
+  "value": "{0} - {1}"
+ },
+ {
+  "name": "Pages_Devices_AddressType_IPv4",
+  "value": "IPv4"
+ },
+ {
+  "name": "Pages_Devices_AddressType_IPv6",
+  "value": "IPv6"
+ },
+ {
+  "name": "Pages_Devices_AddressType_MagicDNS",
+  "value": "MagicDNS hostname"
+ },
+ {
+  "name": "Pages_Devices_Group_Tagged",
+  "value": "Tagged devices"
+ },
+ {
+  "name": "Pages_Devices_Group_This",
+  "value": "This device"
+ },
+ {
+  "name": "Pages_Devices_Group_Your",
+  "value": "Your devices"
+ }
+]

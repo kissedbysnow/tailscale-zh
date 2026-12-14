@@ -1,0 +1,19 @@
+# 本机备份与日志
+pre-apply-*/
+**/pre-apply-*/
+apply.log
+
+# 构建中间产物
+build-src/build/
+build-src/tree/
+build-src/pri.dump.xml
+build-src/priconfig2.xml
+dist/
+
+# 临时文件
+*.bak
+*.tmp
+node_modules/
+Thumbs.db
+desktop.ini
+.DS_Store
