@@ -6,7 +6,7 @@
 
 # 还原 Tailscale 界面为原始英文版：
 #   1) 停止界面进程（tailscaled 服务保持运行，VPN 不会断开）
-#   2) 用备份目录中的 resources.pri / tsgui.dll 覆盖
+#   2) 用备份目录中的 resources.pri / tsgui.dll / tailscale-ipn.exe 覆盖
 #   3) 删除汉化时新增的松散资源目录与图标文件
 #
 # 备份目录优先级：
@@ -60,6 +60,20 @@ $dll = Join-Path $Backup 'tsgui.dll'
 if (Test-Path $dll) {
     Copy-Item $dll (Join-Path $Target 'tsgui.dll') -Force
     Log '已还原 tsgui.dll'
+}
+
+$ipn = Join-Path $Backup 'tailscale-ipn.exe'
+if (Test-Path $ipn) {
+    $srcHash = (Get-FileHash -LiteralPath $ipn -Algorithm SHA256).Hash
+    Copy-Item -LiteralPath $ipn -Destination (Join-Path $Target 'tailscale-ipn.exe') -Force
+    $dstHash = (Get-FileHash -LiteralPath (Join-Path $Target 'tailscale-ipn.exe') -Algorithm SHA256).Hash
+    if ($srcHash -ne $dstHash) {
+        Log '错误：tailscale-ipn.exe 还原后 SHA256 与备份不一致'
+        exit 1
+    }
+    Log "已还原 tailscale-ipn.exe（SHA256 $($dstHash.Substring(0,16))…，与备份一致）"
+} else {
+    Log '警告：备份目录中没有 tailscale-ipn.exe，跳过还原；如曾运行新版安装脚本，请使用包含该文件的备份或重新安装 Tailscale 1.106.5。'
 }
 
 foreach ($d in @('tsgui', 'CommunityToolkit.WinUI.Controls.SettingsControls')) {

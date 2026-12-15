@@ -5,7 +5,7 @@
 
 # Tailscale 界面汉化安装脚本
 # 作用：把 resources.pri 替换为含简体中文的重建版本，补齐 PRI 以路径方式引用的松散资源，
-#       并修补 tsgui.dll 中硬编码的导航项文字。
+#       并修补 tsgui.dll 中硬编码的导航项文字及 tailscale-ipn.exe 中硬编码的托盘提示/菜单文字。
 # 说明：只停止 tailscale-ipn 界面进程，tailscaled 服务保持运行，VPN 连接不会断开。
 
 $ErrorActionPreference = 'Stop'
@@ -45,7 +45,7 @@ Log '已停止 tailscale-ipn 界面进程（tailscaled 服务未受影响）'
 $stamp = Get-Date -Format 'yyyyMMdd-HHmmss'
 $bk = Join-Path $Source "pre-apply-$stamp"
 New-Item -ItemType Directory -Force $bk | Out-Null
-foreach ($f in @('resources.pri', 'tsgui.dll')) {
+foreach ($f in @('resources.pri', 'tsgui.dll', 'tailscale-ipn.exe')) {
     $p = Join-Path $Target $f
     if (Test-Path $p) { Copy-Item $p (Join-Path $bk $f) -Force }
 }
@@ -92,7 +92,20 @@ if (Test-Path $patch) {
     Log '警告：缺少 patch-tsgui-dll.ps1，跳过 DLL 修补'
 }
 
-# 6) 启动界面
+# 6) 修补 tailscale-ipn.exe 中硬编码的托盘提示、右键菜单与服务子菜单文字
+$ipnPatch = Join-Path $Source 'patch-ipn-exe.ps1'
+if (Test-Path $ipnPatch) {
+    & powershell -NoProfile -ExecutionPolicy Bypass -File $ipnPatch -Path (Join-Path $Target 'tailscale-ipn.exe')
+    if ($LASTEXITCODE -ne 0) {
+        Log '警告：tailscale-ipn.exe 修补脚本返回错误，托盘提示与右键菜单可能仍为英文'
+    } else {
+        Log '已处理 tailscale-ipn.exe 托盘提示与右键菜单文字'
+    }
+} else {
+    Log '警告：缺少 patch-ipn-exe.ps1，跳过 tailscale-ipn.exe 修补'
+}
+
+# 7) 启动界面
 Start-Process (Join-Path $Target 'tailscale-ipn.exe')
 Log '已重新启动 tailscale-ipn'
 Log '安装完成'

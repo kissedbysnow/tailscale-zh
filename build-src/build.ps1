@@ -76,7 +76,7 @@ Get-ChildItem -LiteralPath $tree -Force | Where-Object { $_.Name -ne 'Resources.
 }
 
 $pkg = Join-Path $here '..\package'
-foreach ($f in @('apply.ps1', 'restore.ps1', 'patch-tsgui-dll.ps1', 'README.md')) {
+foreach ($f in @('apply.ps1', 'restore.ps1', 'patch-tsgui-dll.ps1', 'patch-ipn-exe.ps1', 'ipn-exe-strings.json', 'README.md')) {
     Copy-Item -LiteralPath (Join-Path $pkg $f) -Destination $OutDir -Force
 }
 foreach ($f in @('LICENSE', 'NOTICE.md')) {

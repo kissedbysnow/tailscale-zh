@@ -1,0 +1,2225 @@
+{
+  "target": "Tailscale 1.106.5 Windows MSI - tailscale-ipn.exe",
+  "originalSize": 29770232,
+  "originalSha256": "85DC29F76256384D4B86F93EAF5B237BBEFE7679128AF49FF5BFBB41DF78917B",
+  "patchedSha256": "D8B57F7A7C278097FE981FA0308547B260C6E17C14CA92A2AE9E7831197A784C",
+  "entryCount": 90,
+  "refCount": 106,
+  "relocatedCount": 10,
+  "entries": [
+    {
+      "old": "None",
+      "new": "无",
+      "oldLen": 4,
+      "newLen": 3,
+      "oldVa": "0x140932955",
+      "oldOff": 9638741,
+      "newVa": "0x140932955",
+      "newOff": 9638741,
+      "relocated": false,
+      "hostVa": null,
+      "refs": [
+        {
+          "va": "0x14086e8fd",
+          "off": 8838909,
+          "leaqPrefix": "488d1d",
+          "lenOff": 8838917,
+          "lenInstrOff": 8838916,
+          "lenPrefix": "b9",
+          "kind": "mov32"
+        }
+      ]
+    },
+    {
+      "old": "Open",
+      "new": "打开",
+      "oldLen": 4,
+      "newLen": 6,
+      "oldVa": "0x140932961",
+      "oldOff": 9638753,
+      "newVa": "0x14094eff6",
+      "newOff": 9755126,
+      "relocated": true,
+      "hostVa": "0x14094efe4",
+      "refs": [
+        {
+          "va": "0x140875b3b",
+          "off": 8868155,
+          "leaqPrefix": "488d3d",
+          "lenOff": 8868163,
+          "lenInstrOff": 8868162,
+          "lenPrefix": "be",
+          "kind": "mov32"
+        }
+      ]
+    },
+    {
+      "old": "Bytes",
+      "new": "流量",
+      "oldLen": 5,
+      "newLen": 6,
+      "oldVa": "0x1409333b1",
+      "oldOff": 9641393,
+      "newVa": "0x1409492df",
+      "newOff": 9731295,
+      "relocated": true,
+      "hostVa": "0x1409492d0",
+      "refs": [
+        {
+          "va": "0x1408839df",
+          "off": 8925151,
+          "leaqPrefix": "488d1d",
+          "lenOff": 8925159,
+          "lenInstrOff": 8925158,
+          "lenPrefix": "b9",
+          "kind": "mov32"
+        }
+      ]
+    },
+    {
+      "old": "Debug",
+      "new": "调试",
+      "oldLen": 5,
+      "newLen": 6,
+      "oldVa": "0x1409333bb",
+      "oldOff": 9641403,
+      "newVa": "0x140953556",
+      "newOff": 9772886,
+      "relocated": true,
+      "hostVa": "0x140953544",
+      "refs": [
+        {
+          "va": "0x1408844a0",
+          "off": 8927904,
+          "leaqPrefix": "488d1d",
+          "lenOff": 8927912,
+          "lenInstrOff": 8927911,
+          "lenPrefix": "b9",
+          "kind": "mov32"
+        }
+      ]
+    },
+    {
+      "old": "E&xit",
+      "new": "退出",
+      "oldLen": 5,
+      "newLen": 6,
+      "oldVa": "0x1409333c5",
+      "oldOff": 9641413,
+      "newVa": "0x14095355c",
+      "newOff": 9772892,
+      "relocated": true,
+      "hostVa": "0x140953544",
+      "refs": [
+        {
+          "va": "0x140884ca1",
+          "off": 8929953,
+          "leaqPrefix": "488d3d",
+          "lenOff": 8929961,
+          "lenInstrOff": 8929960,
+          "lenPrefix": "be",
+          "kind": "mov32"
+        }
+      ]
+    },
+    {
+      "old": "Services",
+      "new": "服务",
+      "oldLen": 8,
+      "newLen": 6,
+      "oldVa": "0x140936d14",
+      "oldOff": 9656084,
+      "newVa": "0x140936d14",
+      "newOff": 9656084,
+      "relocated": false,
+      "hostVa": null,
+      "refs": [
+        {
+          "va": "0x1406ed775",
+          "off": 7261557,
+          "leaqPrefix": "488d0d",
+          "lenOff": 7261553,
+          "lenInstrOff": 7261548,
+          "lenPrefix": "48c7442440",
+          "kind": "movmem"
+        },
+        {
+          "va": "0x14076ccbc",
+          "off": 7783100,
+          "leaqPrefix": "488d15",
+          "lenOff": 7783096,
+          "lenInstrOff": 7783088,
+          "lenPrefix": "48c7842448060000",
+          "kind": "movmem"
+        },
+        {
+          "va": "0x140872f28",
+          "off": 8856872,
+          "leaqPrefix": "488d1d",
+          "lenOff": 8856880,
+          "lenInstrOff": 8856879,
+          "lenPrefix": "b9",
+          "kind": "mov32"
+        }
+      ]
+    },
+    {
+      "old": "&Connect",
+      "new": "连接",
+      "oldLen": 8,
+      "newLen": 6,
+      "oldVa": "0x140936d5c",
+      "oldOff": 9656156,
+      "newVa": "0x140936d5c",
+      "newOff": 9656156,
+      "relocated": false,
+      "hostVa": null,
+      "refs": [
+        {
+          "va": "0x1408836a9",
+          "off": 8924329,
+          "leaqPrefix": "488d3d",
+          "lenOff": 8924337,
+          "lenInstrOff": 8924336,
+          "lenPrefix": "be",
+          "kind": "mov32"
+        }
+      ]
+    },
+    {
+      "old": "Log &out",
+      "new": "注销",
+      "oldLen": 8,
+      "newLen": 6,
+      "oldVa": "0x140936d94",
+      "oldOff": 9656212,
+      "newVa": "0x140936d94",
+      "newOff": 9656212,
+      "relocated": false,
+      "hostVa": null,
+      "refs": [
+        {
+          "va": "0x140896e5d",
+          "off": 9004125,
+          "leaqPrefix": "488d3d",
+          "lenOff": 9004133,
+          "lenInstrOff": 9004132,
+          "lenPrefix": "be",
+          "kind": "mov32"
+        }
+      ]
+    },
+    {
+      "old": "Accounts",
+      "new": "账户",
+      "oldLen": 8,
+      "newLen": 6,
+      "oldVa": "0x140936d9c",
+      "oldOff": 9656220,
+      "newVa": "0x140936d9c",
+      "newOff": 9656220,
+      "relocated": false,
+      "hostVa": null,
+      "refs": [
+        {
+          "va": "0x140897500",
+          "off": 9005824,
+          "leaqPrefix": "488d1d",
+          "lenOff": 9005832,
+          "lenInstrOff": 9005831,
+          "lenPrefix": "b9",
+          "kind": "mov32"
+        }
+      ]
+    },
+    {
+      "old": "Server: ",
+      "new": "服务器: ",
+      "oldLen": 8,
+      "newLen": 11,
+      "oldVa": "0x140936dac",
+      "oldOff": 9656236,
+      "newVa": "0x1409666d1",
+      "newOff": 9851089,
+      "relocated": true,
+      "hostVa": "0x1409666af",
+      "refs": [
+        {
+          "va": "0x1408a248d",
+          "off": 9050765,
+          "leaqPrefix": "488d1d",
+          "lenOff": 9050773,
+          "lenInstrOff": 9050772,
+          "lenPrefix": "b9",
+          "kind": "mov32"
+        }
+      ]
+    },
+    {
+      "old": "Connected",
+      "new": "已连接",
+      "oldLen": 9,
+      "newLen": 9,
+      "oldVa": "0x140937e5d",
+      "oldOff": 9660509,
+      "newVa": "0x140937e5d",
+      "newOff": 9660509,
+      "relocated": false,
+      "hostVa": null,
+      "refs": [
+        {
+          "va": "0x14085bc28",
+          "off": 8761896,
+          "leaqPrefix": "488d15",
+          "lenOff": 8761868,
+          "lenInstrOff": 8761864,
+          "lenPrefix": "48c74008",
+          "kind": "movmem"
+        }
+      ]
+    },
+    {
+      "old": "Locations",
+      "new": "位置",
+      "oldLen": 9,
+      "newLen": 6,
+      "oldVa": "0x140937eb7",
+      "oldOff": 9660599,
+      "newVa": "0x140937eb7",
+      "newOff": 9660599,
+      "relocated": false,
+      "hostVa": null,
+      "refs": [
+        {
+          "va": "0x1405c0250",
+          "off": 6027344,
+          "leaqPrefix": "4c8d15",
+          "lenOff": 6027319,
+          "lenInstrOff": 6027314,
+          "lenPrefix": "4ac7440e08",
+          "kind": "movmem"
+        },
+        {
+          "va": "0x14086efd3",
+          "off": 8840659,
+          "leaqPrefix": "488d05",
+          "lenOff": 8840634,
+          "lenInstrOff": 8840633,
+          "lenPrefix": "bb",
+          "kind": "mov32"
+        }
+      ]
+    },
+    {
+      "old": "&About…",
+      "new": "关于…",
+      "oldLen": 9,
+      "newLen": 9,
+      "oldVa": "0x140937eed",
+      "oldOff": 9660653,
+      "newVa": "0x140937eed",
+      "newOff": 9660653,
+      "relocated": false,
+      "hostVa": null,
+      "refs": [
+        {
+          "va": "0x140884b43",
+          "off": 8929603,
+          "leaqPrefix": "488d3d",
+          "lenOff": 8929611,
+          "lenInstrOff": 8929610,
+          "lenPrefix": "be",
+          "kind": "mov32"
+        }
+      ]
+    },
+    {
+      "old": "&Settings",
+      "new": "设置",
+      "oldLen": 9,
+      "newLen": 6,
+      "oldVa": "0x140937eff",
+      "oldOff": 9660671,
+      "newVa": "0x140937eff",
+      "newOff": 9660671,
+      "relocated": false,
+      "hostVa": null,
+      "refs": [
+        {
+          "va": "0x1408854b7",
+          "off": 8932023,
+          "leaqPrefix": "488d3d",
+          "lenOff": 8932031,
+          "lenInstrOff": 8932030,
+          "lenPrefix": "be",
+          "kind": "mov32"
+        }
+      ]
+    },
+    {
+      "old": "My devices",
+      "new": "我的设备",
+      "oldLen": 10,
+      "newLen": 12,
+      "oldVa": "0x140938e0d",
+      "oldOff": 9664525,
+      "newVa": "0x140976333",
+      "newOff": 9915699,
+      "relocated": true,
+      "hostVa": "0x1409762ff",
+      "refs": [
+        {
+          "va": "0x1406cbfc4",
+          "off": 7124420,
+          "leaqPrefix": "488d1d",
+          "lenOff": 7124428,
+          "lenInstrOff": 7124427,
+          "lenPrefix": "b9",
+          "kind": "mov32"
+        },
+        {
+          "va": "0x14085e060",
+          "off": 8771168,
+          "leaqPrefix": "488d05",
+          "lenOff": 8771176,
+          "lenInstrOff": 8771175,
+          "lenPrefix": "bb",
+          "kind": "mov32"
+        },
+        {
+          "va": "0x14085e080",
+          "off": 8771200,
+          "leaqPrefix": "488d05",
+          "lenOff": 8771208,
+          "lenInstrOff": 8771207,
+          "lenPrefix": "bb",
+          "kind": "mov32"
+        },
+        {
+          "va": "0x1408b8509",
+          "off": 9141001,
+          "leaqPrefix": "488d05",
+          "lenOff": 9141009,
+          "lenInstrOff": 9141008,
+          "lenPrefix": "bb",
+          "kind": "mov32"
+        },
+        {
+          "va": "0x1408b8649",
+          "off": 9141321,
+          "leaqPrefix": "488d05",
+          "lenOff": 9141329,
+          "lenInstrOff": 9141328,
+          "lenPrefix": "bb",
+          "kind": "mov32"
+        }
+      ]
+    },
+    {
+      "old": "Suggestion",
+      "new": "建议",
+      "oldLen": 10,
+      "newLen": 6,
+      "oldVa": "0x140938e21",
+      "oldOff": 9664545,
+      "newVa": "0x140938e21",
+      "newOff": 9664545,
+      "relocated": false,
+      "hostVa": null,
+      "refs": [
+        {
+          "va": "0x14086eb6e",
+          "off": 8839534,
+          "leaqPrefix": "488d1d",
+          "lenOff": 8839542,
+          "lenInstrOff": 8839541,
+          "lenPrefix": "b9",
+          "kind": "mov32"
+        }
+      ]
+    },
+    {
+      "old": " (offline)",
+      "new": " (离线)",
+      "oldLen": 10,
+      "newLen": 9,
+      "oldVa": "0x140938e49",
+      "oldOff": 9664585,
+      "newVa": "0x140938e49",
+      "newOff": 9664585,
+      "relocated": false,
+      "hostVa": null,
+      "refs": [
+        {
+          "va": "0x1408704cc",
+          "off": 8846028,
+          "leaqPrefix": "488d3d",
+          "lenOff": 8846036,
+          "lenInstrOff": 8846035,
+          "lenPrefix": "be",
+          "kind": "mov32"
+        },
+        {
+          "va": "0x1408708cf",
+          "off": 8847055,
+          "leaqPrefix": "488d3d",
+          "lenOff": 8847063,
+          "lenInstrOff": 8847062,
+          "lenPrefix": "be",
+          "kind": "mov32"
+        },
+        {
+          "va": "0x1408724a0",
+          "off": 8854176,
+          "leaqPrefix": "488d3d",
+          "lenOff": 8854184,
+          "lenInstrOff": 8854183,
+          "lenPrefix": "be",
+          "kind": "mov32"
+        }
+      ]
+    },
+    {
+      "old": "Expiration",
+      "new": "有效期",
+      "oldLen": 10,
+      "newLen": 9,
+      "oldVa": "0x140938eb7",
+      "oldOff": 9664695,
+      "newVa": "0x140938eb7",
+      "newOff": 9664695,
+      "relocated": false,
+      "hostVa": null,
+      "refs": [
+        {
+          "va": "0x1408838ae",
+          "off": 8924846,
+          "leaqPrefix": "488d1d",
+          "lenOff": 8924854,
+          "lenInstrOff": 8924853,
+          "lenPrefix": "b9",
+          "kind": "mov32"
+        }
+      ]
+    },
+    {
+      "old": "&Log in...",
+      "new": "登录...",
+      "oldLen": 10,
+      "newLen": 9,
+      "oldVa": "0x140938ec1",
+      "oldOff": 9664705,
+      "newVa": "0x140938ec1",
+      "newOff": 9664705,
+      "relocated": false,
+      "hostVa": null,
+      "refs": [
+        {
+          "va": "0x140883c69",
+          "off": 8925801,
+          "leaqPrefix": "488d3d",
+          "lenOff": 8925809,
+          "lenInstrOff": 8925808,
+          "lenPrefix": "be",
+          "kind": "mov32"
+        },
+        {
+          "va": "0x140896d67",
+          "off": 9003879,
+          "leaqPrefix": "488d3d",
+          "lenOff": 9003887,
+          "lenInstrOff": 9003886,
+          "lenPrefix": "be",
+          "kind": "mov32"
+        },
+        {
+          "va": "0x14089dd0a",
+          "off": 9032458,
+          "leaqPrefix": "488d1d",
+          "lenOff": 9032466,
+          "lenInstrOff": 9032465,
+          "lenPrefix": "b9",
+          "kind": "mov32"
+        }
+      ]
+    },
+    {
+      "old": "Exit nodes",
+      "new": "出口节点",
+      "oldLen": 10,
+      "newLen": 12,
+      "oldVa": "0x140938ecb",
+      "oldOff": 9664715,
+      "newVa": "0x14095ea68",
+      "newOff": 9819240,
+      "relocated": true,
+      "hostVa": "0x14095ea4d",
+      "refs": [
+        {
+          "va": "0x14088423b",
+          "off": 8927291,
+          "leaqPrefix": "488d3d",
+          "lenOff": 8927299,
+          "lenInstrOff": 8927298,
+          "lenPrefix": "be",
+          "kind": "mov32"
+        },
+        {
+          "va": "0x1408a233e",
+          "off": 9050430,
+          "leaqPrefix": "488d1d",
+          "lenOff": 9050438,
+          "lenInstrOff": 9050437,
+          "lenPrefix": "b9",
+          "kind": "mov32"
+        }
+      ]
+    },
+    {
+      "old": "&Connect: ",
+      "new": "连接: ",
+      "oldLen": 10,
+      "newLen": 8,
+      "oldVa": "0x140938ef3",
+      "oldOff": 9664755,
+      "newVa": "0x140938ef3",
+      "newOff": 9664755,
+      "relocated": false,
+      "hostVa": null,
+      "refs": [
+        {
+          "va": "0x14089e4e4",
+          "off": 9034468,
+          "leaqPrefix": "488d1d",
+          "lenOff": 9034476,
+          "lenInstrOff": 9034475,
+          "lenPrefix": "b9",
+          "kind": "mov32"
+        }
+      ]
+    },
+    {
+      "old": "Starting...",
+      "new": "启动中",
+      "oldLen": 11,
+      "newLen": 9,
+      "oldVa": "0x140939ea9",
+      "oldOff": 9668777,
+      "newVa": "0x140939ea9",
+      "newOff": 9668777,
+      "relocated": false,
+      "hostVa": null,
+      "refs": [
+        {
+          "va": "0x14085bab7",
+          "off": 8761527,
+          "leaqPrefix": "488d15",
+          "lenOff": 8761503,
+          "lenInstrOff": 8761499,
+          "lenPrefix": "48c74008",
+          "kind": "movmem"
+        }
+      ]
+    },
+    {
+      "old": "Mullvad VPN",
+      "new": "Mullvad 节点",
+      "oldLen": 11,
+      "newLen": 14,
+      "oldVa": "0x140939ee0",
+      "oldOff": 9668832,
+      "newVa": "0x14097633f",
+      "newOff": 9915711,
+      "relocated": true,
+      "hostVa": "0x1409762ff",
+      "refs": [
+        {
+          "va": "0x14086eed3",
+          "off": 8840403,
+          "leaqPrefix": "488d05",
+          "lenOff": 8840378,
+          "lenInstrOff": 8840377,
+          "lenPrefix": "bb",
+          "kind": "mov32"
+        }
+      ]
+    },
+    {
+      "old": "Preferences",
+      "new": "首选项",
+      "oldLen": 11,
+      "newLen": 9,
+      "oldVa": "0x140939f22",
+      "oldOff": 9668898,
+      "newVa": "0x140939f22",
+      "newOff": 9668898,
+      "relocated": false,
+      "hostVa": null,
+      "refs": [
+        {
+          "va": "0x140885983",
+          "off": 8933251,
+          "leaqPrefix": "488d1d",
+          "lenOff": 8933259,
+          "lenInstrOff": 8933258,
+          "lenPrefix": "b9",
+          "kind": "mov32"
+        }
+      ]
+    },
+    {
+      "old": "This device",
+      "new": "本设备",
+      "oldLen": 11,
+      "newLen": 9,
+      "oldVa": "0x140939f6f",
+      "oldOff": 9668975,
+      "newVa": "0x140939f6f",
+      "newOff": 9668975,
+      "relocated": false,
+      "hostVa": null,
+      "refs": [
+        {
+          "va": "0x1408a223b",
+          "off": 9050171,
+          "leaqPrefix": "488d1d",
+          "lenOff": 9050179,
+          "lenInstrOff": 9050178,
+          "lenPrefix": "b9",
+          "kind": "mov32"
+        }
+      ]
+    },
+    {
+      "old": "(no address)",
+      "new": "(无地址)",
+      "oldLen": 12,
+      "newLen": 11,
+      "oldVa": "0x14093af20",
+      "oldOff": 9672992,
+      "newVa": "0x14093af20",
+      "newOff": 9672992,
+      "relocated": false,
+      "hostVa": null,
+      "refs": [
+        {
+          "va": "0x14085d7c6",
+          "off": 8768966,
+          "leaqPrefix": "488d15",
+          "lenOff": 8768962,
+          "lenInstrOff": 8768961,
+          "lenPrefix": "bb",
+          "kind": "mov32"
+        },
+        {
+          "va": "0x14085d802",
+          "off": 8769026,
+          "leaqPrefix": "488d15",
+          "lenOff": 8769022,
+          "lenInstrOff": 8769021,
+          "lenPrefix": "bb",
+          "kind": "mov32"
+        },
+        {
+          "va": "0x14085d82d",
+          "off": 8769069,
+          "leaqPrefix": "488d15",
+          "lenOff": 8769065,
+          "lenInstrOff": 8769064,
+          "lenPrefix": "bb",
+          "kind": "mov32"
+        }
+      ]
+    },
+    {
+      "old": "All Services",
+      "new": "所有服务",
+      "oldLen": 12,
+      "newLen": 12,
+      "oldVa": "0x14093af68",
+      "oldOff": 9673064,
+      "newVa": "0x14093af68",
+      "newOff": 9673064,
+      "relocated": false,
+      "hostVa": null,
+      "refs": [
+        {
+          "va": "0x1408742f3",
+          "off": 8861939,
+          "leaqPrefix": "488d3d",
+          "lenOff": 8861947,
+          "lenInstrOff": 8861946,
+          "lenPrefix": "be",
+          "kind": "mov32"
+        }
+      ]
+    },
+    {
+      "old": "Open with...",
+      "new": "打开方式",
+      "oldLen": 12,
+      "newLen": 12,
+      "oldVa": "0x14093af74",
+      "oldOff": 9673076,
+      "newVa": "0x14093af74",
+      "newOff": 9673076,
+      "relocated": false,
+      "hostVa": null,
+      "refs": [
+        {
+          "va": "0x140875cfd",
+          "off": 8868605,
+          "leaqPrefix": "488d3d",
+          "lenOff": 8868613,
+          "lenInstrOff": 8868612,
+          "lenPrefix": "be",
+          "kind": "mov32"
+        }
+      ]
+    },
+    {
+      "old": "Connected - ",
+      "new": "已连接 - ",
+      "oldLen": 12,
+      "newLen": 12,
+      "oldVa": "0x14093afbc",
+      "oldOff": 9673148,
+      "newVa": "0x14093afbc",
+      "newOff": 9673148,
+      "relocated": false,
+      "hostVa": null,
+      "refs": [
+        {
+          "va": "0x14089e203",
+          "off": 9033731,
+          "leaqPrefix": "488d1d",
+          "lenOff": 9033739,
+          "lenInstrOff": 9033738,
+          "lenPrefix": "b9",
+          "kind": "mov32"
+        }
+      ]
+    },
+    {
+      "old": "Not connected",
+      "new": "未连接",
+      "oldLen": 13,
+      "newLen": 9,
+      "oldVa": "0x14093c079",
+      "oldOff": 9677433,
+      "newVa": "0x14093c079",
+      "newOff": 9677433,
+      "relocated": false,
+      "hostVa": null,
+      "refs": [
+        {
+          "va": "0x14085bba9",
+          "off": 8761769,
+          "leaqPrefix": "488d15",
+          "lenOff": 8761745,
+          "lenInstrOff": 8761741,
+          "lenPrefix": "48c74008",
+          "kind": "movmem"
+        }
+      ]
+    },
+    {
+      "old": "Connecting...",
+      "new": "连接中…",
+      "oldLen": 13,
+      "newLen": 12,
+      "oldVa": "0x14093c086",
+      "oldOff": 9677446,
+      "newVa": "0x14093c086",
+      "newOff": 9677446,
+      "relocated": false,
+      "hostVa": null,
+      "refs": [
+        {
+          "va": "0x140703ff6",
+          "off": 7353846,
+          "leaqPrefix": "488d1d",
+          "lenOff": 7353854,
+          "lenInstrOff": 7353853,
+          "lenPrefix": "b9",
+          "kind": "mov32"
+        },
+        {
+          "va": "0x14085bbe8",
+          "off": 8761832,
+          "leaqPrefix": "488d15",
+          "lenOff": 8761805,
+          "lenInstrOff": 8761801,
+          "lenPrefix": "48c74008",
+          "kind": "movmem"
+        }
+      ]
+    },
+    {
+      "old": "Recommended: ",
+      "new": "推荐：",
+      "oldLen": 13,
+      "newLen": 9,
+      "oldVa": "0x14093c0ad",
+      "oldOff": 9677485,
+      "newVa": "0x14093c0ad",
+      "newOff": 9677485,
+      "relocated": false,
+      "hostVa": null,
+      "refs": [
+        {
+          "va": "0x1408703b6",
+          "off": 8845750,
+          "leaqPrefix": "488d1d",
+          "lenOff": 8845758,
+          "lenInstrOff": 8845757,
+          "lenPrefix": "b9",
+          "kind": "mov32"
+        },
+        {
+          "va": "0x140871118",
+          "off": 8849176,
+          "leaqPrefix": "488d1d",
+          "lenOff": 8849184,
+          "lenInstrOff": 8849183,
+          "lenPrefix": "b9",
+          "kind": "mov32"
+        }
+      ]
+    },
+    {
+      "old": "Recently Used",
+      "new": "最近使用",
+      "oldLen": 13,
+      "newLen": 12,
+      "oldVa": "0x14093c0ba",
+      "oldOff": 9677498,
+      "newVa": "0x14093c0ba",
+      "newOff": 9677498,
+      "relocated": false,
+      "hostVa": null,
+      "refs": [
+        {
+          "va": "0x140873d7f",
+          "off": 8860543,
+          "leaqPrefix": "488d3d",
+          "lenOff": 8860551,
+          "lenInstrOff": 8860550,
+          "lenPrefix": "be",
+          "kind": "mov32"
+        }
+      ]
+    },
+    {
+      "old": "Bug report...",
+      "new": "问题反馈",
+      "oldLen": 13,
+      "newLen": 12,
+      "oldVa": "0x14093c0ee",
+      "oldOff": 9677550,
+      "newVa": "0x14093c0ee",
+      "newOff": 9677550,
+      "relocated": false,
+      "hostVa": null,
+      "refs": [
+        {
+          "va": "0x1408846de",
+          "off": 8928478,
+          "leaqPrefix": "488d3d",
+          "lenOff": 8928486,
+          "lenInstrOff": 8928485,
+          "lenPrefix": "be",
+          "kind": "mov32"
+        }
+      ]
+    },
+    {
+      "old": "Run unattended",
+      "new": "无人值守",
+      "oldLen": 14,
+      "newLen": 12,
+      "oldVa": "0x14093d226",
+      "oldOff": 9681958,
+      "newVa": "0x14093d226",
+      "newOff": 9681958,
+      "relocated": false,
+      "hostVa": null,
+      "refs": [
+        {
+          "va": "0x140885dd8",
+          "off": 8934360,
+          "leaqPrefix": "488d3d",
+          "lenOff": 8934368,
+          "lenInstrOff": 8934367,
+          "lenPrefix": "be",
+          "kind": "mov32"
+        }
+      ]
+    },
+    {
+      "old": "Tailscale: %s.",
+      "new": "Tailscale：%s",
+      "oldLen": 14,
+      "newLen": 14,
+      "oldVa": "0x14093d242",
+      "oldOff": 9681986,
+      "newVa": "0x14093d242",
+      "newOff": 9681986,
+      "relocated": false,
+      "hostVa": null,
+      "refs": [
+        {
+          "va": "0x14088dadc",
+          "off": 8966364,
+          "leaqPrefix": "488d05",
+          "lenOff": 8966372,
+          "lenInstrOff": 8966371,
+          "lenPrefix": "bb",
+          "kind": "mov32"
+        }
+      ]
+    },
+    {
+      "old": "Network devices",
+      "new": "网络设备",
+      "oldLen": 15,
+      "newLen": 12,
+      "oldVa": "0x14093e425",
+      "oldOff": 9686565,
+      "newVa": "0x14093e425",
+      "newOff": 9686565,
+      "relocated": false,
+      "hostVa": null,
+      "refs": [
+        {
+          "va": "0x14085cddc",
+          "off": 8766428,
+          "leaqPrefix": "488d05",
+          "lenOff": 8766406,
+          "lenInstrOff": 8766405,
+          "lenPrefix": "bb",
+          "kind": "mov32"
+        }
+      ]
+    },
+    {
+      "old": "&Open Tailscale",
+      "new": "打开Tailscale",
+      "oldLen": 15,
+      "newLen": 15,
+      "oldVa": "0x14093e4ca",
+      "oldOff": 9686730,
+      "newVa": "0x14093e4ca",
+      "newOff": 9686730,
+      "relocated": false,
+      "hostVa": null,
+      "refs": [
+        {
+          "va": "0x140885620",
+          "off": 8932384,
+          "leaqPrefix": "488d3d",
+          "lenOff": 8932392,
+          "lenInstrOff": 8932391,
+          "lenPrefix": "be",
+          "kind": "mov32"
+        }
+      ]
+    },
+    {
+      "old": "Connection lost",
+      "new": "连接已断开",
+      "oldLen": 15,
+      "newLen": 15,
+      "oldVa": "0x14093e4e8",
+      "oldOff": 9686760,
+      "newVa": "0x14093e4e8",
+      "newOff": 9686760,
+      "relocated": false,
+      "hostVa": null,
+      "refs": [
+        {
+          "va": "0x14088dbe4",
+          "off": 8966628,
+          "leaqPrefix": "488d1d",
+          "lenOff": 8966636,
+          "lenInstrOff": 8966635,
+          "lenPrefix": "b9",
+          "kind": "mov32"
+        }
+      ]
+    },
+    {
+      "old": "About Tailscale",
+      "new": "关于Tailscale",
+      "oldLen": 15,
+      "newLen": 15,
+      "oldVa": "0x14093e524",
+      "oldOff": 9686820,
+      "newVa": "0x14093e524",
+      "newOff": 9686820,
+      "relocated": false,
+      "hostVa": null,
+      "refs": [
+        {
+          "va": "0x140894dd2",
+          "off": 8995794,
+          "leaqPrefix": "488d0d",
+          "lenOff": 8995771,
+          "lenInstrOff": 8995770,
+          "lenPrefix": "bf",
+          "kind": "mov32"
+        }
+      ]
+    },
+    {
+      "old": "Run exit node...",
+      "new": "用作出口节点",
+      "oldLen": 16,
+      "newLen": 18,
+      "oldVa": "0x14093f841",
+      "oldOff": 9691713,
+      "newVa": "0x14096ee99",
+      "newOff": 9885849,
+      "relocated": true,
+      "hostVa": "0x14096ee72",
+      "refs": [
+        {
+          "va": "0x14086edb0",
+          "off": 8840112,
+          "leaqPrefix": "488d3d",
+          "lenOff": 8840120,
+          "lenInstrOff": 8840119,
+          "lenPrefix": "be",
+          "kind": "mov32"
+        }
+      ]
+    },
+    {
+      "old": "&Renew session...",
+      "new": "续期会话...",
+      "oldLen": 17,
+      "newLen": 15,
+      "oldVa": "0x140940dea",
+      "oldOff": 9697258,
+      "newVa": "0x140940dea",
+      "newOff": 9697258,
+      "relocated": false,
+      "hostVa": null,
+      "refs": [
+        {
+          "va": "0x14089dd25",
+          "off": 9032485,
+          "leaqPrefix": "488d1d",
+          "lenOff": 9032493,
+          "lenInstrOff": 9032492,
+          "lenPrefix": "b9",
+          "kind": "mov32"
+        }
+      ]
+    },
+    {
+      "old": "Reset to defaults",
+      "new": "恢复默认值",
+      "oldLen": 17,
+      "newLen": 15,
+      "oldVa": "0x140940dfb",
+      "oldOff": 9697275,
+      "newVa": "0x140940dfb",
+      "newOff": 9697275,
+      "relocated": false,
+      "hostVa": null,
+      "refs": [
+        {
+          "va": "0x140885ecf",
+          "off": 8934607,
+          "leaqPrefix": "488d3d",
+          "lenOff": 8934615,
+          "lenInstrOff": 8934614,
+          "lenPrefix": "be",
+          "kind": "mov32"
+        }
+      ]
+    },
+    {
+      "old": " Click to reauth.",
+      "new": " 重新认证。",
+      "oldLen": 17,
+      "newLen": 16,
+      "oldVa": "0x140940e3f",
+      "oldOff": 9697343,
+      "newVa": "0x140940e3f",
+      "newOff": 9697343,
+      "relocated": false,
+      "hostVa": null,
+      "refs": [
+        {
+          "va": "0x14088db14",
+          "off": 8966420,
+          "leaqPrefix": "488d3d",
+          "lenOff": 8966428,
+          "lenInstrOff": 8966427,
+          "lenPrefix": "be",
+          "kind": "mov32"
+        }
+      ]
+    },
+    {
+      "old": "Admin &console...",
+      "new": "管理控制台",
+      "oldLen": 17,
+      "newLen": 15,
+      "oldVa": "0x140940e72",
+      "oldOff": 9697394,
+      "newVa": "0x140940e72",
+      "newOff": 9697394,
+      "relocated": false,
+      "hostVa": null,
+      "refs": [
+        {
+          "va": "0x140896c7d",
+          "off": 9003645,
+          "leaqPrefix": "488d3d",
+          "lenOff": 9003653,
+          "lenInstrOff": 9003652,
+          "lenPrefix": "be",
+          "kind": "mov32"
+        }
+      ]
+    },
+    {
+      "old": "Auth expires in: ",
+      "new": "认证到期：",
+      "oldLen": 17,
+      "newLen": 15,
+      "oldVa": "0x140940e94",
+      "oldOff": 9697428,
+      "newVa": "0x140940e94",
+      "newOff": 9697428,
+      "relocated": false,
+      "hostVa": null,
+      "refs": [
+        {
+          "va": "0x1408a1db3",
+          "off": 9049011,
+          "leaqPrefix": "488d1d",
+          "lenOff": 9048999,
+          "lenInstrOff": 9048998,
+          "lenPrefix": "b9",
+          "kind": "mov32"
+        }
+      ]
+    },
+    {
+      "old": "Tailnet exit nodes",
+      "new": "Tailnet 出口节点",
+      "oldLen": 18,
+      "newLen": 20,
+      "oldVa": "0x14094222f",
+      "oldOff": 9702447,
+      "newVa": "0x140970731",
+      "newOff": 9892145,
+      "relocated": true,
+      "hostVa": "0x140970707",
+      "refs": [
+        {
+          "va": "0x14086e73e",
+          "off": 8838462,
+          "leaqPrefix": "488d3d",
+          "lenOff": 8838470,
+          "lenInstrOff": 8838469,
+          "lenPrefix": "be",
+          "kind": "mov32"
+        }
+      ]
+    },
+    {
+      "old": "Restart Connection",
+      "new": "重新启动连接",
+      "oldLen": 18,
+      "newLen": 18,
+      "oldVa": "0x140942277",
+      "oldOff": 9702519,
+      "newVa": "0x140942277",
+      "newOff": 9702519,
+      "relocated": false,
+      "hostVa": null,
+      "refs": [
+        {
+          "va": "0x140884441",
+          "off": 8927809,
+          "leaqPrefix": "488d3d",
+          "lenOff": 8927817,
+          "lenInstrOff": 8927816,
+          "lenPrefix": "be",
+          "kind": "mov32"
+        }
+      ]
+    },
+    {
+      "old": "&Reauthenticate...",
+      "new": "重新认证...",
+      "oldLen": 18,
+      "newLen": 15,
+      "oldVa": "0x140942289",
+      "oldOff": 9702537,
+      "newVa": "0x140942289",
+      "newOff": 9702537,
+      "relocated": false,
+      "hostVa": null,
+      "refs": [
+        {
+          "va": "0x14089dced",
+          "off": 9032429,
+          "leaqPrefix": "488d1d",
+          "lenOff": 9032437,
+          "lenInstrOff": 9032436,
+          "lenPrefix": "b9",
+          "kind": "mov32"
+        }
+      ]
+    },
+    {
+      "old": "Connection State: ",
+      "new": "连接状态：",
+      "oldLen": 18,
+      "newLen": 15,
+      "oldVa": "0x14094229b",
+      "oldOff": 9702555,
+      "newVa": "0x14094229b",
+      "newOff": 9702555,
+      "relocated": false,
+      "hostVa": null,
+      "refs": [
+        {
+          "va": "0x14089e4a1",
+          "off": 9034401,
+          "leaqPrefix": "488d1d",
+          "lenOff": 9034409,
+          "lenInstrOff": 9034408,
+          "lenPrefix": "b9",
+          "kind": "mov32"
+        }
+      ]
+    },
+    {
+      "old": "You're up to date.",
+      "new": "已是最新版。",
+      "oldLen": 18,
+      "newLen": 18,
+      "oldVa": "0x1409422d1",
+      "oldOff": 9702609,
+      "newVa": "0x1409422d1",
+      "newOff": 9702609,
+      "relocated": false,
+      "hostVa": null,
+      "refs": [
+        {
+          "va": "0x140894bed",
+          "off": 8995309,
+          "leaqPrefix": "488d1d",
+          "lenOff": 8995317,
+          "lenInstrOff": 8995316,
+          "lenPrefix": "b9",
+          "kind": "mov32"
+        }
+      ]
+    },
+    {
+      "old": " (Unstable branch)",
+      "new": " (不稳定分支)",
+      "oldLen": 18,
+      "newLen": 18,
+      "oldVa": "0x1409422e3",
+      "oldOff": 9702627,
+      "newVa": "0x1409422e3",
+      "newOff": 9702627,
+      "relocated": false,
+      "hostVa": null,
+      "refs": [
+        {
+          "va": "0x140894c11",
+          "off": 8995345,
+          "leaqPrefix": "488d1d",
+          "lenOff": 8995353,
+          "lenInstrOff": 8995352,
+          "lenPrefix": "b9",
+          "kind": "mov32"
+        }
+      ]
+    },
+    {
+      "old": "Needs admin signing",
+      "new": "需管理员签名",
+      "oldLen": 19,
+      "newLen": 18,
+      "oldVa": "0x1409437a2",
+      "oldOff": 9707938,
+      "newVa": "0x1409437a2",
+      "newOff": 9707938,
+      "relocated": false,
+      "hostVa": null,
+      "refs": [
+        {
+          "va": "0x14085bc68",
+          "off": 8761960,
+          "leaqPrefix": "488d15",
+          "lenOff": 8761932,
+          "lenInstrOff": 8761928,
+          "lenPrefix": "48c74008",
+          "kind": "movmem"
+        }
+      ]
+    },
+    {
+      "old": "Version %v (%v)\r\n\r\n",
+      "new": "版本 %v (%v)\r\n\r\n",
+      "oldLen": 19,
+      "newLen": 18,
+      "oldVa": "0x140943886",
+      "oldOff": 9708166,
+      "newVa": "0x140943886",
+      "newOff": 9708166,
+      "relocated": false,
+      "hostVa": null,
+      "refs": [
+        {
+          "va": "0x140894aab",
+          "off": 8994987,
+          "leaqPrefix": "488d0d",
+          "lenOff": 8994995,
+          "lenInstrOff": 8994994,
+          "lenPrefix": "bf",
+          "kind": "mov32"
+        }
+      ]
+    },
+    {
+      "old": "In use by other user",
+      "new": "其他用户占用",
+      "oldLen": 20,
+      "newLen": 18,
+      "oldVa": "0x1409450b9",
+      "oldOff": 9714361,
+      "newVa": "0x1409450b9",
+      "newOff": 9714361,
+      "relocated": false,
+      "hostVa": null,
+      "refs": [
+        {
+          "va": "0x14085baf3",
+          "off": 8761587,
+          "leaqPrefix": "488d15",
+          "lenOff": 8761563,
+          "lenInstrOff": 8761559,
+          "lenPrefix": "48c74008",
+          "kind": "movmem"
+        }
+      ]
+    },
+    {
+      "old": "Needs authentication",
+      "new": "需要登录认证",
+      "oldLen": 20,
+      "newLen": 18,
+      "oldVa": "0x1409450cd",
+      "oldOff": 9714381,
+      "newVa": "0x1409450cd",
+      "newOff": 9714381,
+      "relocated": false,
+      "hostVa": null,
+      "refs": [
+        {
+          "va": "0x14085bb2f",
+          "off": 8761647,
+          "leaqPrefix": "488d15",
+          "lenOff": 8761623,
+          "lenInstrOff": 8761619,
+          "lenPrefix": "48c74008",
+          "kind": "movmem"
+        }
+      ]
+    },
+    {
+      "old": "Needs admin approval",
+      "new": "需管理员批准",
+      "oldLen": 20,
+      "newLen": 18,
+      "oldVa": "0x1409450e1",
+      "oldOff": 9714401,
+      "newVa": "0x1409450e1",
+      "newOff": 9714401,
+      "relocated": false,
+      "hostVa": null,
+      "refs": [
+        {
+          "va": "0x14085bb6d",
+          "off": 8761709,
+          "leaqPrefix": "488d15",
+          "lenOff": 8761683,
+          "lenInstrOff": 8761679,
+          "lenPrefix": "48c74008",
+          "kind": "movmem"
+        }
+      ]
+    },
+    {
+      "old": "&Update available...",
+      "new": "发现更新...",
+      "oldLen": 20,
+      "newLen": 15,
+      "oldVa": "0x1409451e5",
+      "oldOff": 9714661,
+      "newVa": "0x1409451e5",
+      "newOff": 9714661,
+      "relocated": false,
+      "hostVa": null,
+      "refs": [
+        {
+          "va": "0x1408849a5",
+          "off": 8929189,
+          "leaqPrefix": "488d3d",
+          "lenOff": 8929197,
+          "lenInstrOff": 8929196,
+          "lenPrefix": "be",
+          "kind": "mov32"
+        }
+      ]
+    },
+    {
+      "old": "This device: %s (%s)",
+      "new": "本设备: %s (%s)",
+      "oldLen": 20,
+      "newLen": 18,
+      "oldVa": "0x140945235",
+      "oldOff": 9714741,
+      "newVa": "0x140945235",
+      "newOff": 9714741,
+      "relocated": false,
+      "hostVa": null,
+      "refs": [
+        {
+          "va": "0x1408a21e3",
+          "off": 9050083,
+          "leaqPrefix": "488d05",
+          "lenOff": 9050091,
+          "lenInstrOff": 9050090,
+          "lenPrefix": "bb",
+          "kind": "mov32"
+        }
+      ]
+    },
+    {
+      "old": "Use &Notepad for URLs",
+      "new": "用记事本打开",
+      "oldLen": 21,
+      "newLen": 18,
+      "oldVa": "0x1409466b6",
+      "oldOff": 9719990,
+      "newVa": "0x1409466b6",
+      "newOff": 9719990,
+      "relocated": false,
+      "hostVa": null,
+      "refs": [
+        {
+          "va": "0x14088478b",
+          "off": 8928651,
+          "leaqPrefix": "488d3d",
+          "lenOff": 8928659,
+          "lenInstrOff": 8928658,
+          "lenPrefix": "be",
+          "kind": "mov32"
+        }
+      ]
+    },
+    {
+      "old": "Latest %s version: %s",
+      "new": "最新 %s 版本：%s",
+      "oldLen": 21,
+      "newLen": 21,
+      "oldVa": "0x140946734",
+      "oldOff": 9720116,
+      "newVa": "0x140946734",
+      "newOff": 9720116,
+      "relocated": false,
+      "hostVa": null,
+      "refs": [
+        {
+          "va": "0x140894bb4",
+          "off": 8995252,
+          "leaqPrefix": "488d0d",
+          "lenOff": 8995260,
+          "lenInstrOff": 8995259,
+          "lenPrefix": "bf",
+          "kind": "mov32"
+        }
+      ]
+    },
+    {
+      "old": "Key expiration: Never",
+      "new": "密钥永不过期",
+      "oldLen": 21,
+      "newLen": 18,
+      "oldVa": "0x14094675e",
+      "oldOff": 9720158,
+      "newVa": "0x14094675e",
+      "newOff": 9720158,
+      "relocated": false,
+      "hostVa": null,
+      "refs": [
+        {
+          "va": "0x1408a1d71",
+          "off": 9048945,
+          "leaqPrefix": "488d05",
+          "lenOff": 9048941,
+          "lenInstrOff": 9048940,
+          "lenPrefix": "bb",
+          "kind": "mov32"
+        }
+      ]
+    },
+    {
+      "old": "No exit node available",
+      "new": "无可用出口节点",
+      "oldLen": 22,
+      "newLen": 21,
+      "oldVa": "0x140947bd0",
+      "oldOff": 9725392,
+      "newVa": "0x140947bd0",
+      "newOff": 9725392,
+      "relocated": false,
+      "hostVa": null,
+      "refs": [
+        {
+          "va": "0x14086e82d",
+          "off": 8838701,
+          "leaqPrefix": "488d3d",
+          "lenOff": 8838709,
+          "lenInstrOff": 8838708,
+          "lenPrefix": "be",
+          "kind": "mov32"
+        }
+      ]
+    },
+    {
+      "old": "Use Tailscale &subnets",
+      "new": "使用子网路由",
+      "oldLen": 22,
+      "newLen": 18,
+      "oldVa": "0x140947c3e",
+      "oldOff": 9725502,
+      "newVa": "0x140947c3e",
+      "newOff": 9725502,
+      "relocated": false,
+      "hostVa": null,
+      "refs": [
+        {
+          "va": "0x140885be1",
+          "off": 8933857,
+          "leaqPrefix": "488d3d",
+          "lenOff": 8933865,
+          "lenInstrOff": 8933864,
+          "lenPrefix": "be",
+          "kind": "mov32"
+        }
+      ]
+    },
+    {
+      "old": "Tailscale: Starting...",
+      "new": "Tailscale：启动中",
+      "oldLen": 22,
+      "newLen": 21,
+      "oldVa": "0x140947c6a",
+      "oldOff": 9725546,
+      "newVa": "0x140947c6a",
+      "newOff": 9725546,
+      "relocated": false,
+      "hostVa": null,
+      "refs": [
+        {
+          "va": "0x14088e4e6",
+          "off": 8968934,
+          "leaqPrefix": "488d1d",
+          "lenOff": 8968942,
+          "lenInstrOff": 8968941,
+          "lenPrefix": "b9",
+          "kind": "mov32"
+        }
+      ]
+    },
+    {
+      "old": "Recommended: (Awaiting)",
+      "new": "推荐：(等待中)",
+      "oldLen": 23,
+      "newLen": 20,
+      "oldVa": "0x1409491d3",
+      "oldOff": 9731027,
+      "newVa": "0x1409491d3",
+      "newOff": 9731027,
+      "relocated": false,
+      "hostVa": null,
+      "refs": [
+        {
+          "va": "0x14087117d",
+          "off": 8849277,
+          "leaqPrefix": "488d1d",
+          "lenOff": 8849285,
+          "lenInstrOff": 8849284,
+          "lenPrefix": "b9",
+          "kind": "mov32"
+        }
+      ]
+    },
+    {
+      "old": "&Add another account...",
+      "new": "添加其他账户...",
+      "oldLen": 23,
+      "newLen": 21,
+      "oldVa": "0x1409492a2",
+      "oldOff": 9731234,
+      "newVa": "0x1409492a2",
+      "newOff": 9731234,
+      "relocated": false,
+      "hostVa": null,
+      "refs": [
+        {
+          "va": "0x140896b67",
+          "off": 9003367,
+          "leaqPrefix": "488d3d",
+          "lenOff": 9003375,
+          "lenInstrOff": 9003374,
+          "lenPrefix": "be",
+          "kind": "mov32"
+        }
+      ]
+    },
+    {
+      "old": "Key expiration: Expired",
+      "new": "密钥已过期",
+      "oldLen": 23,
+      "newLen": 15,
+      "oldVa": "0x1409492d0",
+      "oldOff": 9731280,
+      "newVa": "0x1409492d0",
+      "newOff": 9731280,
+      "relocated": false,
+      "hostVa": null,
+      "refs": [
+        {
+          "va": "0x1408a1d9d",
+          "off": 9048989,
+          "leaqPrefix": "488d05",
+          "lenOff": 9048985,
+          "lenInstrOff": 9048984,
+          "lenPrefix": "bb",
+          "kind": "mov32"
+        }
+      ]
+    },
+    {
+      "old": "Tailscale: Connecting...",
+      "new": "Tailscale：连接中…",
+      "oldLen": 24,
+      "newLen": 24,
+      "oldVa": "0x14094ab5f",
+      "oldOff": 9737567,
+      "newVa": "0x14094ab5f",
+      "newOff": 9737567,
+      "relocated": false,
+      "hostVa": null,
+      "refs": [
+        {
+          "va": "0x14088da03",
+          "off": 8966147,
+          "leaqPrefix": "488d1d",
+          "lenOff": 8966143,
+          "lenInstrOff": 8966142,
+          "lenPrefix": "ba",
+          "kind": "mov32"
+        }
+      ]
+    },
+    {
+      "old": "Location-based exit nodes",
+      "new": "按位置的出口节点",
+      "oldLen": 25,
+      "newLen": 24,
+      "oldVa": "0x14094bf48",
+      "oldOff": 9742664,
+      "newVa": "0x14094bf48",
+      "newOff": 9742664,
+      "relocated": false,
+      "hostVa": null,
+      "refs": [
+        {
+          "va": "0x14086e774",
+          "off": 8838516,
+          "leaqPrefix": "488d3d",
+          "lenOff": 8838524,
+          "lenInstrOff": 8838523,
+          "lenPrefix": "be",
+          "kind": "mov32"
+        }
+      ]
+    },
+    {
+      "old": "Start &Onboarding Test...",
+      "new": "开始入门测试...",
+      "oldLen": 25,
+      "newLen": 21,
+      "oldVa": "0x14094bfc5",
+      "oldOff": 9742789,
+      "newVa": "0x14094bfc5",
+      "newOff": 9742789,
+      "relocated": false,
+      "hostVa": null,
+      "refs": [
+        {
+          "va": "0x140884876",
+          "off": 8928886,
+          "leaqPrefix": "488d3d",
+          "lenOff": 8928894,
+          "lenInstrOff": 8928893,
+          "lenPrefix": "be",
+          "kind": "mov32"
+        }
+      ]
+    },
+    {
+      "old": "Tailscale: Please log in.",
+      "new": "Tailscale：请登录。",
+      "oldLen": 25,
+      "newLen": 24,
+      "oldVa": "0x14094c042",
+      "oldOff": 9742914,
+      "newVa": "0x14094c042",
+      "newOff": 9742914,
+      "relocated": false,
+      "hostVa": null,
+      "refs": [
+        {
+          "va": "0x14088e5b0",
+          "off": 8969136,
+          "leaqPrefix": "488d1d",
+          "lenOff": 8969144,
+          "lenInstrOff": 8969143,
+          "lenPrefix": "b9",
+          "kind": "mov32"
+        }
+      ]
+    },
+    {
+      "old": "Allow local network access",
+      "new": "允许访问本地网络",
+      "oldLen": 26,
+      "newLen": 24,
+      "oldVa": "0x14094d896",
+      "oldOff": 9749142,
+      "newVa": "0x14094d896",
+      "newOff": 9749142,
+      "relocated": false,
+      "hostVa": null,
+      "refs": [
+        {
+          "va": "0x14086ecb5",
+          "off": 8839861,
+          "leaqPrefix": "488d3d",
+          "lenOff": 8839869,
+          "lenInstrOff": 8839868,
+          "lenPrefix": "be",
+          "kind": "mov32"
+        }
+      ]
+    },
+    {
+      "old": "Connected - Using exit node",
+      "new": "已连接 - 经出口节点",
+      "oldLen": 27,
+      "newLen": 27,
+      "oldVa": "0x14094efae",
+      "oldOff": 9755054,
+      "newVa": "0x14094efae",
+      "newOff": 9755054,
+      "relocated": false,
+      "hostVa": null,
+      "refs": [
+        {
+          "va": "0x14089e1a8",
+          "off": 9033640,
+          "leaqPrefix": "4c8d05",
+          "lenOff": 9033613,
+          "lenInstrOff": 9033609,
+          "lenPrefix": "48c74218",
+          "kind": "movmem"
+        }
+      ]
+    },
+    {
+      "old": "Allow &incoming connections",
+      "new": "允许传入连接",
+      "oldLen": 27,
+      "newLen": 18,
+      "oldVa": "0x14094efe4",
+      "oldOff": 9755108,
+      "newVa": "0x14094efe4",
+      "newOff": 9755108,
+      "relocated": false,
+      "hostVa": null,
+      "refs": [
+        {
+          "va": "0x140885a4b",
+          "off": 8933451,
+          "leaqPrefix": "488d3d",
+          "lenOff": 8933459,
+          "lenInstrOff": 8933458,
+          "lenPrefix": "be",
+          "kind": "mov32"
+        }
+      ]
+    },
+    {
+      "old": "Use Tailscale &DNS settings",
+      "new": "使用 Tailscale DNS 设置",
+      "oldLen": 27,
+      "newLen": 27,
+      "oldVa": "0x14094efff",
+      "oldOff": 9755135,
+      "newVa": "0x14094efff",
+      "newOff": 9755135,
+      "relocated": false,
+      "hostVa": null,
+      "refs": [
+        {
+          "va": "0x140885b12",
+          "off": 8933650,
+          "leaqPrefix": "488d3d",
+          "lenOff": 8933658,
+          "lenInstrOff": 8933657,
+          "lenPrefix": "be",
+          "kind": "mov32"
+        }
+      ]
+    },
+    {
+      "old": "Automatically install &updates",
+      "new": "自动安装更新",
+      "oldLen": 30,
+      "newLen": 18,
+      "oldVa": "0x140953544",
+      "oldOff": 9772868,
+      "newVa": "0x140953544",
+      "newOff": 9772868,
+      "relocated": false,
+      "hostVa": null,
+      "refs": [
+        {
+          "va": "0x140885caa",
+          "off": 8934058,
+          "leaqPrefix": "488d3d",
+          "lenOff": 8934066,
+          "lenInstrOff": 8934065,
+          "lenPrefix": "be",
+          "kind": "mov32"
+        }
+      ]
+    },
+    {
+      "old": "Tailscale: in use by other user",
+      "new": "Tailscale：其他用户占用",
+      "oldLen": 31,
+      "newLen": 30,
+      "oldVa": "0x1409548fb",
+      "oldOff": 9777915,
+      "newVa": "0x1409548fb",
+      "newOff": 9777915,
+      "relocated": false,
+      "hostVa": null,
+      "refs": [
+        {
+          "va": "0x14088e427",
+          "off": 8968743,
+          "leaqPrefix": "488d1d",
+          "lenOff": 8968751,
+          "lenInstrOff": 8968750,
+          "lenPrefix": "b9",
+          "kind": "mov32"
+        }
+      ]
+    },
+    {
+      "old": "%v received  |  %v sent  |  %v %s",
+      "new": "收到 %v  |  发送 %v  |  %v %s",
+      "oldLen": 33,
+      "newLen": 33,
+      "oldVa": "0x140957626",
+      "oldOff": 9789478,
+      "newVa": "0x140957626",
+      "newOff": 9789478,
+      "relocated": false,
+      "hostVa": null,
+      "refs": [
+        {
+          "va": "0x1408a2003",
+          "off": 9049603,
+          "leaqPrefix": "488d05",
+          "lenOff": 9049611,
+          "lenInstrOff": 9049610,
+          "lenPrefix": "bb",
+          "kind": "mov32"
+        }
+      ]
+    },
+    {
+      "old": "Cannot connect to Tailscale service",
+      "new": "无法连接到 Tailscale 服务",
+      "oldLen": 35,
+      "newLen": 32,
+      "oldVa": "0x140959bf8",
+      "oldOff": 9799160,
+      "newVa": "0x140959bf8",
+      "newOff": 9799160,
+      "relocated": false,
+      "hostVa": null,
+      "refs": [
+        {
+          "va": "0x14085bcc1",
+          "off": 8762049,
+          "leaqPrefix": "488d0d",
+          "lenOff": 8761996,
+          "lenInstrOff": 8761992,
+          "lenPrefix": "48c74008",
+          "kind": "movmem"
+        }
+      ]
+    },
+    {
+      "old": "0B received  |  0B sent  |  0 links",
+      "new": "收到 0B  |  发送 0B  |  0链接",
+      "oldLen": 35,
+      "newLen": 35,
+      "oldVa": "0x140959ca7",
+      "oldOff": 9799335,
+      "newVa": "0x140959ca7",
+      "newOff": 9799335,
+      "relocated": false,
+      "hostVa": null,
+      "refs": [
+        {
+          "va": "0x1408839eb",
+          "off": 8925163,
+          "leaqPrefix": "488d3d",
+          "lenOff": 8925171,
+          "lenInstrOff": 8925170,
+          "lenPrefix": "be",
+          "kind": "mov32"
+        }
+      ]
+    },
+    {
+      "old": "Tailscale: Please refresh your session.",
+      "new": "Tailscale：请刷新会话",
+      "oldLen": 39,
+      "newLen": 27,
+      "oldVa": "0x14095ea4d",
+      "oldOff": 9819213,
+      "newVa": "0x14095ea4d",
+      "newOff": 9819213,
+      "relocated": false,
+      "hostVa": null,
+      "refs": [
+        {
+          "va": "0x14088ddc9",
+          "off": 8967113,
+          "leaqPrefix": "488d05",
+          "lenOff": 8967109,
+          "lenInstrOff": 8967108,
+          "lenPrefix": "bb",
+          "kind": "mov32"
+        }
+      ]
+    },
+    {
+      "old": "Tailscale: Connected. Click for options.",
+      "new": "Tailscale：已连接。点击选项。",
+      "oldLen": 40,
+      "newLen": 39,
+      "oldVa": "0x14095fcc0",
+      "oldOff": 9823936,
+      "newVa": "0x14095fcc0",
+      "newOff": 9823936,
+      "relocated": false,
+      "hostVa": null,
+      "refs": [
+        {
+          "va": "0x14088da11",
+          "off": 8966161,
+          "leaqPrefix": "488d1d",
+          "lenOff": 8966157,
+          "lenInstrOff": 8966156,
+          "lenPrefix": "ba",
+          "kind": "mov32"
+        }
+      ]
+    },
+    {
+      "old": "Cannot reach exit node, connection blocked",
+      "new": "无法连接出口节点，连接已阻断",
+      "oldLen": 42,
+      "newLen": 42,
+      "oldVa": "0x140961ce7",
+      "oldOff": 9832167,
+      "newVa": "0x140961ce7",
+      "newOff": 9832167,
+      "relocated": false,
+      "hostVa": null,
+      "refs": [
+        {
+          "va": "0x14089e12a",
+          "off": 9033514,
+          "leaqPrefix": "4c8d05",
+          "lenOff": 9033489,
+          "lenInstrOff": 9033485,
+          "lenPrefix": "48c74218",
+          "kind": "movmem"
+        }
+      ]
+    },
+    {
+      "old": "Tailscale: Disconnected. Click to connect.",
+      "new": "Tailscale：未连接。点击连接。",
+      "oldLen": 42,
+      "newLen": 39,
+      "oldVa": "0x140961d8f",
+      "oldOff": 9832335,
+      "newVa": "0x140961d8f",
+      "newOff": 9832335,
+      "relocated": false,
+      "hostVa": null,
+      "refs": [
+        {
+          "va": "0x14088dfde",
+          "off": 8967646,
+          "leaqPrefix": "488d1d",
+          "lenOff": 8967654,
+          "lenInstrOff": 8967653,
+          "lenPrefix": "b9",
+          "kind": "mov32"
+        }
+      ]
+    },
+    {
+      "old": "Failed connecting to the Tailscale service (%s)",
+      "new": "无法连接 Tailscale 服务 (%s)",
+      "oldLen": 47,
+      "newLen": 34,
+      "oldVa": "0x1409666af",
+      "oldOff": 9851055,
+      "newVa": "0x1409666af",
+      "newOff": 9851055,
+      "relocated": false,
+      "hostVa": null,
+      "refs": [
+        {
+          "va": "0x14089e42c",
+          "off": 9034284,
+          "leaqPrefix": "488d05",
+          "lenOff": 9034292,
+          "lenInstrOff": 9034291,
+          "lenPrefix": "bb",
+          "kind": "mov32"
+        }
+      ]
+    },
+    {
+      "old": "Tailscale: Server has not approved this device.",
+      "new": "Tailscale：服务器尚未批准此设备。",
+      "oldLen": 47,
+      "newLen": 45,
+      "oldVa": "0x14096670d",
+      "oldOff": 9851149,
+      "newVa": "0x14096670d",
+      "newOff": 9851149,
+      "relocated": false,
+      "hostVa": null,
+      "refs": [
+        {
+          "va": "0x14088e759",
+          "off": 8969561,
+          "leaqPrefix": "488d1d",
+          "lenOff": 8969569,
+          "lenInstrOff": 8969568,
+          "lenPrefix": "b9",
+          "kind": "mov32"
+        }
+      ]
+    },
+    {
+      "old": "Your organization settings require you to use an exit node.",
+      "new": "组织设置要求使用出口节点。",
+      "oldLen": 59,
+      "newLen": 39,
+      "oldVa": "0x14096ee72",
+      "oldOff": 9885810,
+      "newVa": "0x14096ee72",
+      "newOff": 9885810,
+      "relocated": false,
+      "hostVa": null,
+      "refs": [
+        {
+          "va": "0x14086e7aa",
+          "off": 8838570,
+          "leaqPrefix": "488d3d",
+          "lenOff": 8838578,
+          "lenInstrOff": 8838577,
+          "lenPrefix": "be",
+          "kind": "mov32"
+        }
+      ]
+    },
+    {
+      "old": "Tailscale: A tailnet administrator has not signed this device.",
+      "new": "Tailscale：管理员尚未签名此设备",
+      "oldLen": 62,
+      "newLen": 42,
+      "oldVa": "0x140970707",
+      "oldOff": 9892103,
+      "newVa": "0x140970707",
+      "newOff": 9892103,
+      "relocated": false,
+      "hostVa": null,
+      "refs": [
+        {
+          "va": "0x14088e1ea",
+          "off": 8968170,
+          "leaqPrefix": "488d1d",
+          "lenOff": 8968178,
+          "lenInstrOff": 8968177,
+          "lenPrefix": "b9",
+          "kind": "mov32"
+        }
+      ]
+    },
+    {
+      "old": "Latest %s version is %s, but you're running something even newer: %v (Congrats?)",
+      "new": "最新%s版 %s，当前版本更高：%v，恭喜？",
+      "oldLen": 80,
+      "newLen": 52,
+      "oldVa": "0x1409762ff",
+      "oldOff": 9915647,
+      "newVa": "0x1409762ff",
+      "newOff": 9915647,
+      "relocated": false,
+      "hostVa": null,
+      "refs": [
+        {
+          "va": "0x140894d2b",
+          "off": 8995627,
+          "leaqPrefix": "488d0d",
+          "lenOff": 8995635,
+          "lenInstrOff": 8995634,
+          "lenPrefix": "bf",
+          "kind": "mov32"
+        }
+      ]
+    }
+  ]
+}
